@@ -77,22 +77,6 @@ const covers: Record<string, { tag: string; big: string; small: string; art: Rea
       </g>
     ),
   },
-  "wifi-ad-formats": {
-    tag: "Реклама в Wi‑Fi", big: "4 формата", small: "баннеров в момент подключения",
-    art: (
-      <g>
-        {[0, 1, 2, 3].map((i) => (
-          <PhoneShape key={i} x={690 + i * 122} y={410 + (i % 2) * 24} w={104} h={216}>
-            <rect x="10" y="32" width="92" height="172" rx="12" fill={i === 0 ? RED : SOFT} />
-            {i === 1 && [0, 1, 2].map((k) => <rect key={k} x="22" y={60 + k * 40} width="68" height="28" rx="8" fill={BG} stroke={RED} strokeWidth="3" />)}
-            {i === 2 && [0, 1, 2].map((k) => <g key={k}><circle cx="30" cy={78 + k * 36} r="9" fill="none" stroke={RED} strokeWidth="3" /><rect x="46" y={73 + k * 36} width="44" height="9" rx="4.5" fill={INK} opacity=".55" /></g>)}
-            {i === 3 && <><rect x="22" y="70" width="68" height="16" rx="6" fill={BG} /><rect x="22" y="96" width="68" height="16" rx="6" fill={BG} /><rect x="22" y="130" width="68" height="22" rx="11" fill={RED} /></>}
-            {i === 0 && <circle cx="56" cy="110" r="26" fill={BG} opacity=".9" />}
-          </PhoneShape>
-        ))}
-      </g>
-    ),
-  },
 };
 
 export function hasCover(slug: string) { return slug in covers; }
@@ -162,27 +146,7 @@ function TariffCompare() {
   );
 }
 
-function AdCtr() {
-  const data: [string, number, string][] = [["Академический", 6.7, "6,7%"], ["Соколов", 5.4, "5,4%"], ["Совкомбанк", 5, "5%"], ["СКМ", 4.95, "4,95%"]];
-  const max = 7, x0 = 250, w = 640;
-  return (
-    <svg viewBox="0 0 1000 380" className="block h-auto w-full text-foreground">
-      <rect width="1000" height="380" rx="20" fill="var(--card)" />
-      <text x="40" y="58" fontSize="24" fontWeight="700" fill={INK}>CTR кампаний в сети HVALA mobile</text>
-      {data.map(([name, v, label], i) => (
-        <g key={name} transform={`translate(0 ${100 + i * 64})`}>
-          <text x="40" y="30" fontSize="21" fill={INK}>{name}</text>
-          <rect x={x0} y="6" width={w} height="34" rx="10" fill={SOFT} />
-          <rect x={x0} y="6" width={(w * v) / max} height="34" rx="10" fill={i === 0 ? RED : INK} opacity={i === 0 ? 1 : 0.75} />
-          <text x={x0 + (w * v) / max + 14} y="31" fontSize="21" fontWeight="700" fill={INK}>{label}</text>
-        </g>
-      ))}
-      <text x="40" y="358" fontSize="17" fill={MUTED}>Средний CTR кампаний сети — от 3%</text>
-    </svg>
-  );
-}
-
-const infographics: Record<string, () => React.ReactElement> = { "guest-steps": GuestSteps, "tariff-compare": TariffCompare, "ad-ctr": AdCtr };
+const infographics: Record<string, () => React.ReactElement> = { "guest-steps": GuestSteps, "tariff-compare": TariffCompare };
 
 export function Infographic({ id, alt }: { id: string; alt: string }) {
   const Art = infographics[id];
