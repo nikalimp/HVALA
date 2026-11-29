@@ -77,7 +77,7 @@ export const site = {
   // Лицо компании — ждём от клиента (бриф, «Пробелы»)
   person: null as null | { name: string; jobTitle: string; description: string; sameAs: string[] },
 
-  metrikaId: 0, // тестовый адрес без счётчика — исключение spec §9; к запуску обязателен
+  metrikaId: 114491110, // Яндекс Метрика hvalacloud.com (вырезается deploy-kit на тесте)
   darkTheme: true,
 
   features: {
