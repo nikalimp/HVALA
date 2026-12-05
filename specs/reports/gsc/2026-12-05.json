@@ -1,0 +1,4281 @@
+{
+ "site": "https://hvalacloud.com/",
+ "generated": "2026-12-05T05:45:05.375Z",
+ "period": {
+  "current": [
+   "2026-11-05",
+   "2026-12-02"
+  ],
+  "previous": [
+   "2026-10-08",
+   "2026-11-04"
+  ]
+ },
+ "totals": {
+  "current": {
+   "clicks": 2,
+   "impressions": 761,
+   "ctr": 0.26,
+   "position": 13.8
+  },
+  "previous": null
+ },
+ "daily": [
+  {
+   "date": "2026-11-28",
+   "clicks": 1,
+   "impressions": 109,
+   "ctr": 0.92,
+   "position": 12.2
+  },
+  {
+   "date": "2026-11-29",
+   "clicks": 0,
+   "impressions": 140,
+   "ctr": 0,
+   "position": 15.7
+  },
+  {
+   "date": "2026-11-30",
+   "clicks": 0,
+   "impressions": 213,
+   "ctr": 0,
+   "position": 14.3
+  },
+  {
+   "date": "2026-12-01",
+   "clicks": 1,
+   "impressions": 157,
+   "ctr": 0.64,
+   "position": 11.4
+  },
+  {
+   "date": "2026-12-02",
+   "clicks": 0,
+   "impressions": 142,
+   "ctr": 0,
+   "position": 15
+  }
+ ],
+ "pages": [
+  {
+   "key": "https://hvalacloud.com/glossary/hotspot/",
+   "clicks": 1,
+   "impressions": 90,
+   "ctr": 1.11,
+   "position": 19.3,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/o2o-marketing/",
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 50,
+   "position": 22,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/",
+   "clicks": 0,
+   "impressions": 153,
+   "ctr": 0,
+   "position": 1.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/about/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5.3,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/blog/guest-wifi-guest-database/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/blog/one-time-payment-vs-subscription/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/contacts",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 1.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/aruba/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/cisco/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.7,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/eltex/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/grandstream/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/huawei/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/keenetic/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 3.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/mikrotik/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 14.9,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/ruckus/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/equipment/zyxel/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/event",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/franchise",
+   "clicks": 0,
+   "impressions": 61,
+   "ctr": 0,
+   "position": 7.3,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/average-check/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 31.8,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/call-authorization/",
+   "clicks": 0,
+   "impressions": 45,
+   "ctr": 0,
+   "position": 23.9,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/capsman/",
+   "clicks": 0,
+   "impressions": 30,
+   "ctr": 0,
+   "position": 16.3,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/captive-portal-android-ios/",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 24.1,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/captive-portal/",
+   "clicks": 0,
+   "impressions": 55,
+   "ctr": 0,
+   "position": 11.6,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/cpm/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 41.8,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/ctr/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 47.6,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/guest-wifi/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 17,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/horeca/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 34.6,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/hotspot-timeouts-mac-cookies/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8.8,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/look-alike/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/ltv-guest/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/mac-address/",
+   "clicks": 0,
+   "impressions": 36,
+   "ctr": 0,
+   "position": 8.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "clicks": 0,
+   "impressions": 42,
+   "ctr": 0,
+   "position": 27.6,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/nat-firewall-mangle/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/nps/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/pp-758-801/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 5.7,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/radius-server/",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 13.9,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/retargeting/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 26,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/retention-rate/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/sms-authorization/",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 23.9,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/ssid/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 18.4,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/vlan-trunk-bridge/",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 7.5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "clicks": 0,
+   "impressions": 81,
+   "ctr": 0,
+   "position": 16.3,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/glossary/wifi-marketing/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/privacy-policy/",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/services/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/services/event-wifi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/services/guest-wifi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37,
+   "prev": null
+  },
+  {
+   "key": "https://hvalacloud.com/trap",
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  }
+ ],
+ "pages90": [
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "clicks": 1,
+   "impressions": 90,
+   "ctr": 1.11,
+   "position": 19.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/o2o-marketing/",
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 50,
+   "position": 22
+  },
+  {
+   "page": "https://hvalacloud.com/",
+   "clicks": 0,
+   "impressions": 153,
+   "ctr": 0,
+   "position": 1.5
+  },
+  {
+   "page": "https://hvalacloud.com/about/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5.3
+  },
+  {
+   "page": "https://hvalacloud.com/blog/guest-wifi-guest-database/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://hvalacloud.com/blog/one-time-payment-vs-subscription/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1.5
+  },
+  {
+   "page": "https://hvalacloud.com/contacts",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 1.5
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/aruba/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/cisco/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.7
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/eltex/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/grandstream/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 30.5
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/huawei/",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/keenetic/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 3.5
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/mikrotik/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 14.9
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/ruckus/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/zyxel/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://hvalacloud.com/event",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://hvalacloud.com/franchise",
+   "clicks": 0,
+   "impressions": 61,
+   "ctr": 0,
+   "position": 7.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/average-check/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 31.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "clicks": 0,
+   "impressions": 45,
+   "ctr": 0,
+   "position": 23.9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/capsman/",
+   "clicks": 0,
+   "impressions": 30,
+   "ctr": 0,
+   "position": 16.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal-android-ios/",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 24.1
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "clicks": 0,
+   "impressions": 55,
+   "ctr": 0,
+   "position": 11.6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/cpm/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 41.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ctr/",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 47.6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 17
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/horeca/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 34.6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot-timeouts-mac-cookies/",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 8.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/look-alike/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ltv-guest/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mac-address/",
+   "clicks": 0,
+   "impressions": 36,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "clicks": 0,
+   "impressions": 42,
+   "ctr": 0,
+   "position": 27.6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/nat-firewall-mangle/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/nps/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/pp-758-801/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 5.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 13.9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/retargeting/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/retention-rate/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 23.9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ssid/",
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0,
+   "position": 18.4
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/vlan-trunk-bridge/",
+   "clicks": 0,
+   "impressions": 21,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "clicks": 0,
+   "impressions": 81,
+   "ctr": 0,
+   "position": 16.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-marketing/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://hvalacloud.com/privacy-policy/",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://hvalacloud.com/services/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://hvalacloud.com/services/event-wifi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 42
+  },
+  {
+   "page": "https://hvalacloud.com/services/guest-wifi/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "page": "https://hvalacloud.com/trap",
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 1
+  }
+ ],
+ "pagesLost": [],
+ "queries": [
+  {
+   "key": "android captive portal",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "aruba central",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "ca ssid meaning",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "capsman",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 15.7,
+   "prev": null
+  },
+  {
+   "key": "capsman mikrotik",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 30.7,
+   "prev": null
+  },
+  {
+   "key": "capsman mikrotik что это",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 7.3,
+   "prev": null
+  },
+  {
+   "key": "captive portal",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 11.6,
+   "prev": null
+  },
+  {
+   "key": "captive portal login что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6,
+   "prev": null
+  },
+  {
+   "key": "captive portal что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 4.3,
+   "prev": null
+  },
+  {
+   "key": "captive portal это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "captive portals",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56,
+   "prev": null
+  },
+  {
+   "key": "captive wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "captive.apple.com что это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5,
+   "prev": null
+  },
+  {
+   "key": "captiveportallogin что это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5,
+   "prev": null
+  },
+  {
+   "key": "cpm в рекламе это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50,
+   "prev": null
+  },
+  {
+   "key": "cpm что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54,
+   "prev": null
+  },
+  {
+   "key": "cpm это что",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51,
+   "prev": null
+  },
+  {
+   "key": "ctr кликабельность",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45,
+   "prev": null
+  },
+  {
+   "key": "ctr медийной рекламы",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52,
+   "prev": null
+  },
+  {
+   "key": "flash call",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "flash call авторизация",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 24.5,
+   "prev": null
+  },
+  {
+   "key": "flash call звонок",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17.5,
+   "prev": null
+  },
+  {
+   "key": "flash call сервисы",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "flashcall что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "hello cuva",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49,
+   "prev": null
+  },
+  {
+   "key": "horeca маркетинг",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 36.3,
+   "prev": null
+  },
+  {
+   "key": "hotspot 2.0",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5,
+   "prev": null
+  },
+  {
+   "key": "hotspot faq",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 56,
+   "prev": null
+  },
+  {
+   "key": "hotspot mikrotik",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39,
+   "prev": null
+  },
+  {
+   "key": "hotspot wifi",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 27.1,
+   "prev": null
+  },
+  {
+   "key": "hotspot wifi авторизация",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 22.3,
+   "prev": null
+  },
+  {
+   "key": "hotspot контакти",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40,
+   "prev": null
+  },
+  {
+   "key": "hotspot це",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9.8,
+   "prev": null
+  },
+  {
+   "key": "hotspot что это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "hotspot это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "hotspot это точка доступа",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "hvala",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 3.3,
+   "prev": null
+  },
+  {
+   "key": "hvalacloud",
+   "clicks": 0,
+   "impressions": 189,
+   "ctr": 0,
+   "position": 2.6,
+   "prev": null
+  },
+  {
+   "key": "idle timeout это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "mesh wifi что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "mesh система что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30,
+   "prev": null
+  },
+  {
+   "key": "mesh система это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29,
+   "prev": null
+  },
+  {
+   "key": "mikrotik capsman",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 19.8,
+   "prev": null
+  },
+  {
+   "key": "nps standard",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82,
+   "prev": null
+  },
+  {
+   "key": "o2o",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33,
+   "prev": null
+  },
+  {
+   "key": "radius",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5,
+   "prev": null
+  },
+  {
+   "key": "radius internet",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4,
+   "prev": null
+  },
+  {
+   "key": "radius network",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7,
+   "prev": null
+  },
+  {
+   "key": "radius wifi authentication",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1,
+   "prev": null
+  },
+  {
+   "key": "radius сервер это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5,
+   "prev": null
+  },
+  {
+   "key": "service radius",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2,
+   "prev": null
+  },
+  {
+   "key": "serwer radius",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 98,
+   "prev": null
+  },
+  {
+   "key": "sms авторизация",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29,
+   "prev": null
+  },
+  {
+   "key": "ssid как узнать",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69,
+   "prev": null
+  },
+  {
+   "key": "tagged и untagged порты",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.4,
+   "prev": null
+  },
+  {
+   "key": "vlan tagged untagged",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "what is radius server",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84,
+   "prev": null
+  },
+  {
+   "key": "wi fi для клиентов",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3,
+   "prev": null
+  },
+  {
+   "key": "wi fi с авторизацией",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19,
+   "prev": null
+  },
+  {
+   "key": "wifi captive portal",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "wifi hotspot server",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "wifi hotspot настройка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17.5,
+   "prev": null
+  },
+  {
+   "key": "wifi radius",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5,
+   "prev": null
+  },
+  {
+   "key": "wifi авторизация",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "wifi гостевой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28,
+   "prev": null
+  },
+  {
+   "key": "wifi с авторизацией",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "wifi хотспот что это",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.8,
+   "prev": null
+  },
+  {
+   "key": "авторизация wi fi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "авторизация wi-fi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "авторизация wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 18.3,
+   "prev": null
+  },
+  {
+   "key": "авторизация wifi ru",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "авторизация wifi по смс",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "авторизация в сети wifi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "авторизация в сети вай фай",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.5,
+   "prev": null
+  },
+  {
+   "key": "авторизация вай фай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "авторизация входящим звонком",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15,
+   "prev": null
+  },
+  {
+   "key": "авторизация для wi fi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16,
+   "prev": null
+  },
+  {
+   "key": "авторизация для доступа в интернет",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13.7,
+   "prev": null
+  },
+  {
+   "key": "авторизация звонков в приложении",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "авторизация по входящему звонку",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 36.5,
+   "prev": null
+  },
+  {
+   "key": "авторизация по звонку вместо смс",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 33,
+   "prev": null
+  },
+  {
+   "key": "авторизация по звонку на номер телефона",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 30.3,
+   "prev": null
+  },
+  {
+   "key": "авторизация по звонку телефона",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 36.5,
+   "prev": null
+  },
+  {
+   "key": "авторизация по смс",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 14.7,
+   "prev": null
+  },
+  {
+   "key": "авторизация пользователей wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33,
+   "prev": null
+  },
+  {
+   "key": "авторизация при подключении к wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "авторизация публичного wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.7,
+   "prev": null
+  },
+  {
+   "key": "авторизация с помощью звонка",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 45,
+   "prev": null
+  },
+  {
+   "key": "авторизация цены",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21,
+   "prev": null
+  },
+  {
+   "key": "авторизация через sms",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 28,
+   "prev": null
+  },
+  {
+   "key": "авторизация через wifi",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 22.5,
+   "prev": null
+  },
+  {
+   "key": "авторизация через звонок",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.3,
+   "prev": null
+  },
+  {
+   "key": "авторизация через звонок сервис",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 15.3,
+   "prev": null
+  },
+  {
+   "key": "аутентификация по звонку",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "аутентификация через звонок",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47,
+   "prev": null
+  },
+  {
+   "key": "база ретаргетинг",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18,
+   "prev": null
+  },
+  {
+   "key": "бесшовный wi fi",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 41,
+   "prev": null
+  },
+  {
+   "key": "бесшовный wi-fi для офиса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5,
+   "prev": null
+  },
+  {
+   "key": "бесшовный wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 45.7,
+   "prev": null
+  },
+  {
+   "key": "бесшовный wifi для офиса",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "бесшовный вай фай",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 34.8,
+   "prev": null
+  },
+  {
+   "key": "вай фай авторизация",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 17.6,
+   "prev": null
+  },
+  {
+   "key": "вай фай для клиентов",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 17.7,
+   "prev": null
+  },
+  {
+   "key": "вай фай с авторизацией что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "верификация по звонку",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23,
+   "prev": null
+  },
+  {
+   "key": "где смотреть ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 41,
+   "prev": null
+  },
+  {
+   "key": "гостевая сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24,
+   "prev": null
+  },
+  {
+   "key": "гостевая сеть это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "гостевой вай фай с авторизацией",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17.5,
+   "prev": null
+  },
+  {
+   "key": "гостевой вайфай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25,
+   "prev": null
+  },
+  {
+   "key": "гостевые порталы",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 27.5,
+   "prev": null
+  },
+  {
+   "key": "закон авторизации wifi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 27,
+   "prev": null
+  },
+  {
+   "key": "идентификация wifi",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.5,
+   "prev": null
+  },
+  {
+   "key": "идентификация пользователей wifi",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 12.5,
+   "prev": null
+  },
+  {
+   "key": "как назвать точку доступа",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19.5,
+   "prev": null
+  },
+  {
+   "key": "как посчитать наполняемость чека",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52,
+   "prev": null
+  },
+  {
+   "key": "как работает mesh система",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5,
+   "prev": null
+  },
+  {
+   "key": "как рассчитывается средний чек",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43,
+   "prev": null
+  },
+  {
+   "key": "как сделать авторизацию вай фай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14,
+   "prev": null
+  },
+  {
+   "key": "как считать ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49,
+   "prev": null
+  },
+  {
+   "key": "как узнать ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26,
+   "prev": null
+  },
+  {
+   "key": "когда это ввели",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "команда hotspot",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 29,
+   "prev": null
+  },
+  {
+   "key": "маркетинг horeca",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28,
+   "prev": null
+  },
+  {
+   "key": "мобильный хот спот",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22,
+   "prev": null
+  },
+  {
+   "key": "мобильный хот спот что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "от чего зависит средний чек",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55,
+   "prev": null
+  },
+  {
+   "key": "питання та відповіді hotspot",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74,
+   "prev": null
+  },
+  {
+   "key": "портал авторизации wi fi hotspot",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "ретаргетинг услуги",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34,
+   "prev": null
+  },
+  {
+   "key": "сервер radius",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21,
+   "prev": null
+  },
+  {
+   "key": "сервис авторизации по звонку",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 16.1,
+   "prev": null
+  },
+  {
+   "key": "система авторизации wifi",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 21.6,
+   "prev": null
+  },
+  {
+   "key": "технология mesh что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11,
+   "prev": null
+  },
+  {
+   "key": "флэш кол",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27,
+   "prev": null
+  },
+  {
+   "key": "флэш колл",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15,
+   "prev": null
+  },
+  {
+   "key": "формула ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43,
+   "prev": null
+  },
+  {
+   "key": "хот спот это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8,
+   "prev": null
+  },
+  {
+   "key": "хотспот вай фай",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 12,
+   "prev": null
+  },
+  {
+   "key": "хотспот это",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 10.3,
+   "prev": null
+  },
+  {
+   "key": "хотспоты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "частный адрес wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7,
+   "prev": null
+  },
+  {
+   "key": "что значит авторизация wi fi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22,
+   "prev": null
+  },
+  {
+   "key": "что значит авторизация в сети вай фай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26,
+   "prev": null
+  },
+  {
+   "key": "что значит авторизация вайфая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21,
+   "prev": null
+  },
+  {
+   "key": "что значит вай фай с авторизацией",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22,
+   "prev": null
+  },
+  {
+   "key": "что значит средний чек",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20,
+   "prev": null
+  },
+  {
+   "key": "что означает средний чек в ресторане",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13,
+   "prev": null
+  },
+  {
+   "key": "что такое cpm",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52,
+   "prev": null
+  },
+  {
+   "key": "что такое hot spot",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "что такое авторизация вай фай",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9,
+   "prev": null
+  },
+  {
+   "key": "что такое авторизация интернета",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45,
+   "prev": null
+  },
+  {
+   "key": "что такое авторизация сети wi fi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23,
+   "prev": null
+  },
+  {
+   "key": "что такое гостевая сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26,
+   "prev": null
+  },
+  {
+   "key": "что такое мас адрес wi fi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10,
+   "prev": null
+  },
+  {
+   "key": "что такое мобильный хот спот",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66,
+   "prev": null
+  },
+  {
+   "key": "что такое номер ssid",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15,
+   "prev": null
+  }
+ ],
+ "pageQueries": [
+  {
+   "page": "https://hvalacloud.com/",
+   "query": "hello cuva",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "page": "https://hvalacloud.com/",
+   "query": "hvala",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 3.3
+  },
+  {
+   "page": "https://hvalacloud.com/",
+   "query": "hvalacloud",
+   "clicks": 0,
+   "impressions": 136,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://hvalacloud.com/contacts",
+   "query": "hvalacloud",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/aruba/",
+   "query": "aruba central",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/mikrotik/",
+   "query": "hotspot mikrotik",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 39
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/mikrotik/",
+   "query": "wifi hotspot server",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://hvalacloud.com/equipment/mikrotik/",
+   "query": "wifi hotspot настройка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17.5
+  },
+  {
+   "page": "https://hvalacloud.com/franchise",
+   "query": "hvalacloud",
+   "clicks": 0,
+   "impressions": 61,
+   "ctr": 0,
+   "position": 7.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/average-check/",
+   "query": "как посчитать наполняемость чека",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/average-check/",
+   "query": "как рассчитывается средний чек",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/average-check/",
+   "query": "от чего зависит средний чек",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 55
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/average-check/",
+   "query": "что значит средний чек",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/average-check/",
+   "query": "что означает средний чек в ресторане",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "flash call",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "flash call авторизация",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 24.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "flash call звонок",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "flash call сервисы",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "flashcall что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация входящим звонком",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация звонков в приложении",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация по входящему звонку",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 36.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация по звонку вместо смс",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 31
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация по звонку на номер телефона",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 30.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация по звонку телефона",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 36.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация с помощью звонка",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация через звонок",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 23.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "авторизация через звонок сервис",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 15.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "аутентификация по звонку",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "аутентификация через звонок",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 47
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "верификация по звонку",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "сервис авторизации по звонку",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 16.1
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "флэш кол",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/call-authorization/",
+   "query": "флэш колл",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/capsman/",
+   "query": "capsman",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 15.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/capsman/",
+   "query": "capsman mikrotik",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 30.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/capsman/",
+   "query": "capsman mikrotik что это",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 7.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/capsman/",
+   "query": "mikrotik capsman",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 19.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal-android-ios/",
+   "query": "android captive portal",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal-android-ios/",
+   "query": "captive.apple.com что это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 10.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "captive portal",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 11.6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "captive portal login что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "captive portal что это",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 4.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "captive portal это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "captive portals",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "captive wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "captiveportallogin что это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/captive-portal/",
+   "query": "wifi captive portal",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/cpm/",
+   "query": "cpm в рекламе это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 50
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/cpm/",
+   "query": "cpm что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 54
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/cpm/",
+   "query": "cpm это что",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 51
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/cpm/",
+   "query": "что такое cpm",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ctr/",
+   "query": "ctr кликабельность",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ctr/",
+   "query": "ctr медийной рекламы",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 52
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ctr/",
+   "query": "где смотреть ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 41
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ctr/",
+   "query": "как считать ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 49
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ctr/",
+   "query": "как узнать ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ctr/",
+   "query": "формула ctr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 43
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "wi fi для клиентов",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "wifi гостевой",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "вай фай для клиентов",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 17.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "гостевая сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 24
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "гостевая сеть это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "гостевой вай фай с авторизацией",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "гостевой вайфай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/guest-wifi/",
+   "query": "что такое гостевая сеть",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/horeca/",
+   "query": "horeca маркетинг",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 36.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/horeca/",
+   "query": "маркетинг horeca",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot-timeouts-mac-cookies/",
+   "query": "idle timeout это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot 2.0",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot faq",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 56
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot wifi",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 27.1
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot wifi авторизация",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 22.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot контакти",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 40
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot це",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot что это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "hotspot это точка доступа",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "wifi hotspot настройка",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 21.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "wifi хотспот что это",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "гостевые порталы",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 27.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "команда hotspot",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "мобильный хот спот",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "мобильный хот спот что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "питання та відповіді hotspot",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 74
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "портал авторизации wi fi hotspot",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "хот спот это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "хотспот вай фай",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 12
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "хотспот это",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 10.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "хотспоты",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "что такое hot spot",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/hotspot/",
+   "query": "что такое мобильный хот спот",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 66
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mac-address/",
+   "query": "частный адрес wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mac-address/",
+   "query": "что такое мас адрес wi fi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "mesh wifi что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "mesh система что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 30
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "mesh система это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "бесшовный wi fi",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 41
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "бесшовный wi-fi для офиса",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "бесшовный wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 45.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "бесшовный wifi для офиса",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "бесшовный вай фай",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 34.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "как работает mesh система",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/mesh-wifi/",
+   "query": "технология mesh что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/nps/",
+   "query": "nps standard",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 82
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/o2o-marketing/",
+   "query": "o2o",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/pp-758-801/",
+   "query": "когда это ввели",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "radius",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "radius internet",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "radius network",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "radius wifi authentication",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "radius сервер это",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "service radius",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "serwer radius",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 98
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "what is radius server",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 84
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "wifi radius",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/radius-server/",
+   "query": "сервер radius",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/retargeting/",
+   "query": "база ретаргетинг",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/retargeting/",
+   "query": "ретаргетинг услуги",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 34
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "query": "sms авторизация",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 29
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "query": "авторизация wifi по смс",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "query": "авторизация по звонку вместо смс",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 37
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "query": "авторизация по смс",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 14.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "query": "авторизация цены",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "query": "авторизация через sms",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 28
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/sms-authorization/",
+   "query": "авторизация через wifi",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 28.8
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ssid/",
+   "query": "ca ssid meaning",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ssid/",
+   "query": "ssid как узнать",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 69
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ssid/",
+   "query": "как назвать точку доступа",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/ssid/",
+   "query": "что такое номер ssid",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 15
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/vlan-trunk-bridge/",
+   "query": "tagged и untagged порты",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.4
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/vlan-trunk-bridge/",
+   "query": "vlan tagged untagged",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "wi fi с авторизацией",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "wifi авторизация",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 18
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "wifi с авторизацией",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация wi fi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация wi-fi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 20
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 18.3
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация wifi ru",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация в сети wifi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация в сети вай фай",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация вай фай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация для wi fi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация для доступа в интернет",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 13.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация пользователей wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 33
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация при подключении к wifi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация публичного wifi",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 10.7
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "авторизация через wifi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 16
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "вай фай авторизация",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 17.6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "вай фай с авторизацией что это",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "закон авторизации wifi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "идентификация wifi",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 13.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "идентификация пользователей wifi",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 12.5
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "как сделать авторизацию вай фай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "система авторизации wifi",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 21.6
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "что значит авторизация wi fi",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "что значит авторизация в сети вай фай",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 26
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "что значит авторизация вайфая",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 21
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "что значит вай фай с авторизацией",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 22
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "что такое авторизация вай фай",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "что такое авторизация интернета",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 45
+  },
+  {
+   "page": "https://hvalacloud.com/glossary/wifi-authorization/",
+   "query": "что такое авторизация сети wi fi",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 23
+  },
+  {
+   "page": "https://hvalacloud.com/privacy-policy/",
+   "query": "hvalacloud",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "page": "https://hvalacloud.com/services/",
+   "query": "hvala",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "page": "https://hvalacloud.com/trap",
+   "query": "hvalacloud",
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 1
+  }
+ ],
+ "devices": [
+  {
+   "device": "DESKTOP",
+   "clicks": 1,
+   "impressions": 522,
+   "ctr": 0.19,
+   "position": 13.3
+  },
+  {
+   "device": "MOBILE",
+   "clicks": 1,
+   "impressions": 237,
+   "ctr": 0.42,
+   "position": 14.9
+  },
+  {
+   "device": "TABLET",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
+  }
+ ],
+ "countries": [
+  {
+   "country": "rus",
+   "clicks": 2,
+   "impressions": 389,
+   "ctr": 0.51,
+   "position": 18.7
+  },
+  {
+   "country": "are",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "country": "arg",
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 3
+  },
+  {
+   "country": "arm",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "country": "aus",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  {
+   "country": "aze",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4.5
+  },
+  {
+   "country": "bfa",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "country": "bgd",
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0,
+   "position": 3.6
+  },
+  {
+   "country": "bhr",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
+   "country": "blr",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 8.6
+  },
+  {
+   "country": "bra",
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 3.8
+  },
+  {
+   "country": "can",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 17.5
+  },
+  {
+   "country": "chn",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "country": "col",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.3
+  },
+  {
+   "country": "cze",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 4
+  }
+ ],
+ "searchAppearance": [
+  {
+   "type": "PRODUCT_SNIPPETS",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1.5
+  }
+ ],
+ "sitemaps": [
+  {
+   "path": "https://hvalacloud.com/sitemap.xml",
+   "lastSubmitted": "2026-11-29T19:07:42.459Z",
+   "lastDownloaded": "2026-12-03T11:05:22.270Z",
+   "isPending": false,
+   "errors": "0",
+   "warnings": "0",
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "63",
+     "indexed": "0"
+    }
+   ]
+  }
+ ],
+ "sitemapUrls": 64,
+ "pagesWithImpressions": 48,
+ "bySection": {
+  "/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 0,
+   "impressions": 153
+  },
+  "/services/": {
+   "urls": 3,
+   "withImpressions": 3,
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/cases/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 0
+  },
+  "/about/": {
+   "urls": 1,
+   "withImpressions": 1,
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/contacts/": {
+   "urls": 1,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 13
+  },
+  "/blog/": {
+   "urls": 11,
+   "withImpressions": 2,
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/glossary/": {
+   "urls": 33,
+   "withImpressions": 25,
+   "clicks": 2,
+   "impressions": 527
+  },
+  "/equipment/": {
+   "urls": 13,
+   "withImpressions": 9,
+   "clicks": 0,
+   "impressions": 30
+  },
+  "/event/": {
+   "urls": 0,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/franchise/": {
+   "urls": 0,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 61
+  },
+  "/privacy-policy/": {
+   "urls": 0,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 20
+  },
+  "/trap/": {
+   "urls": 0,
+   "withImpressions": 0,
+   "clicks": 0,
+   "impressions": 33
+  }
+ },
+ "coverage": {
+  "Страница отправлена и проиндексирована": 32,
+  "Обнаружена, не проиндексирована": 10,
+  "URL неизвестен Google": 5
+ },
+ "inspections": [
+  {
+   "url": "https://hvalacloud.com/glossary/hotspot/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T03:25:59Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/hotspot/",
+   "userCanonical": "https://hvalacloud.com/glossary/hotspot/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/o2o-marketing/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T06:23:07Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/o2o-marketing/",
+   "userCanonical": "https://hvalacloud.com/glossary/o2o-marketing/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-12-03T04:40:16Z",
+   "googleCanonical": "https://hvalacloud.com/",
+   "userCanonical": "https://hvalacloud.com/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/about/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-22T16:00:14Z",
+   "googleCanonical": "https://hvalacloud.com/about/",
+   "userCanonical": "https://hvalacloud.com/about/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/guest-wifi-guest-database/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-22T13:52:29Z",
+   "googleCanonical": "https://hvalacloud.com/blog/guest-wifi-guest-database/",
+   "userCanonical": "https://hvalacloud.com/blog/guest-wifi-guest-database/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/blog/one-time-payment-vs-subscription/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-22T14:10:31Z",
+   "googleCanonical": "https://hvalacloud.com/blog/one-time-payment-vs-subscription/",
+   "userCanonical": "https://hvalacloud.com/blog/one-time-payment-vs-subscription/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/contacts",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-03T09:09:42Z",
+   "googleCanonical": "https://hvalacloud.com/contacts",
+   "userCanonical": "https://hvalacloud.com/contacts",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/aruba/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T14:29:09Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/aruba/",
+   "userCanonical": "https://hvalacloud.com/equipment/aruba/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/cisco/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T15:05:44Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/cisco/",
+   "userCanonical": "https://hvalacloud.com/equipment/cisco/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/eltex/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T15:06:59Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/eltex/",
+   "userCanonical": "https://hvalacloud.com/equipment/eltex/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/grandstream/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T14:30:22Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/grandstream/",
+   "userCanonical": "https://hvalacloud.com/equipment/grandstream/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/huawei/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T13:57:22Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/huawei/",
+   "userCanonical": "https://hvalacloud.com/equipment/huawei/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/keenetic/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T14:29:57Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/keenetic/",
+   "userCanonical": "https://hvalacloud.com/equipment/keenetic/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/mikrotik/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T14:29:34Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/mikrotik/",
+   "userCanonical": "https://hvalacloud.com/equipment/mikrotik/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/ruckus/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T15:08:05Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/ruckus/",
+   "userCanonical": "https://hvalacloud.com/equipment/ruckus/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/zyxel/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T15:08:33Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/zyxel/",
+   "userCanonical": "https://hvalacloud.com/equipment/zyxel/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/event",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-12T10:30:13Z",
+   "googleCanonical": "https://hvalacloud.com/event",
+   "userCanonical": "https://hvalacloud.com/event",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/franchise",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-10-19T01:27:22Z",
+   "googleCanonical": "https://hvalacloud.com/franchise",
+   "userCanonical": "https://hvalacloud.com/franchise",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/average-check/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T06:35:10Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/average-check/",
+   "userCanonical": "https://hvalacloud.com/glossary/average-check/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/call-authorization/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T05:24:33Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/call-authorization/",
+   "userCanonical": "https://hvalacloud.com/glossary/call-authorization/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/capsman/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T17:25:33Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/capsman/",
+   "userCanonical": "https://hvalacloud.com/glossary/capsman/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/captive-portal-android-ios/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T15:09:46Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/captive-portal-android-ios/",
+   "userCanonical": "https://hvalacloud.com/glossary/captive-portal-android-ios/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/captive-portal/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T03:16:52Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/captive-portal/",
+   "userCanonical": "https://hvalacloud.com/glossary/captive-portal/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/cpm/",
+   "hasImpressions": true,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T05:30:26Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/cpm/",
+   "userCanonical": "https://hvalacloud.com/glossary/cpm/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/cases/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-22T12:11:32Z",
+   "googleCanonical": "https://hvalacloud.com/cases/",
+   "userCanonical": "https://hvalacloud.com/cases/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/contacts/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-23T04:22:25Z",
+   "googleCanonical": "https://hvalacloud.com/contacts/",
+   "userCanonical": "https://hvalacloud.com/contacts/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-22T12:40:25Z",
+   "googleCanonical": "https://hvalacloud.com/blog/",
+   "userCanonical": "https://hvalacloud.com/blog/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T04:35:36Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/",
+   "userCanonical": "https://hvalacloud.com/glossary/",
+   "crawledAs": "MOBILE",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/wifi-auth-methods-comparison/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/pp-2607/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/ubiquiti/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/nps-in-horeca-via-wifi/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/customer-segmentation/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T07:54:44Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/customer-segmentation/",
+   "userCanonical": "https://hvalacloud.com/glossary/customer-segmentation/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/tp-link/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/wifi-session-and-traffic-limits/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/loyalty-program/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T08:45:02Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/loyalty-program/",
+   "userCanonical": "https://hvalacloud.com/glossary/loyalty-program/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/equipment/d-link/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-28T14:55:47Z",
+   "googleCanonical": "https://hvalacloud.com/equipment/d-link/",
+   "userCanonical": "https://hvalacloud.com/equipment/d-link/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/blog/lost-guests-return-campaigns/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/rfm-analysis/",
+   "hasImpressions": false,
+   "verdict": "PASS",
+   "coverageState": "Страница отправлена и проиндексирована",
+   "indexingState": "INDEXING_ALLOWED",
+   "robotsTxtState": "ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "lastCrawlTime": "2026-11-25T05:42:10Z",
+   "googleCanonical": "https://hvalacloud.com/glossary/rfm-analysis/",
+   "userCanonical": "https://hvalacloud.com/glossary/rfm-analysis/",
+   "crawledAs": "MOBILE",
+   "richResults": [
+    "Строки навигации"
+   ],
+   "richVerdict": "PASS"
+  },
+  {
+   "url": "https://hvalacloud.com/blog/o2o-conversions-guest-wifi/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/wifi-session-limits/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/wifi-law-compliance-checklist/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/lost-guests/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "URL неизвестен Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/guest-wifi-setup-mistakes/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/glossary/walled-garden/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  },
+  {
+   "url": "https://hvalacloud.com/blog/open-wifi-fines-russia/",
+   "hasImpressions": false,
+   "verdict": "NEUTRAL",
+   "coverageState": "Обнаружена, не проиндексирована",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "richResults": []
+  }
+ ]
+}

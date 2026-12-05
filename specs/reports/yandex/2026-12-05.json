@@ -1,0 +1,486 @@
+{
+ "host": "hvalacloud.com",
+ "generated": "2026-12-05T05:45:09.057Z",
+ "period": [
+  "2026-11-07",
+  "2026-12-04"
+ ],
+ "webmaster": {
+  "host": "https://hvalacloud.com/",
+  "sitemapAdded": {
+   "url": "https://hvalacloud.com/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
+  "candidates": [
+   "https://hvalacloud.com/ verified=true"
+  ],
+  "summary": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/summary: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "queries": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/search-queries/popular: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "history": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/search-queries/all/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "indexing": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/indexing/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "inSearch": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/search-urls/in-search/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "sitemaps": {
+   "sitemaps": []
+  },
+  "diagnostics": {
+   "problems": {
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "PRESENT",
+     "last_state_update": "2026-11-30T08:00:39.420+03:00"
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    }
+   }
+  }
+ },
+ "metrika": {
+  "counter": {
+   "id": 114491110,
+   "site": "hvalacloud.com",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    31,
+    25,
+    35.48387097,
+    8.25806452
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      18,
+      18,
+      38.88888889,
+      6.61111111
+     ]
+    },
+    {
+     "key": "Internal traffic",
+     "values": [
+      7,
+      1,
+      0,
+      15.28571429
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      6,
+      6,
+      66.66666667,
+      5
+     ]
+    }
+   ]
+  },
+  "referers": {
+   "totals": [
+    13,
+    7,
+    30.76923077,
+    10.53846154
+   ],
+   "rows": [
+    {
+     "key": "hvalacloud.com",
+     "values": [
+      7,
+      1,
+      0,
+      15.28571429
+     ]
+    },
+    {
+     "key": "google.com",
+     "values": [
+      6,
+      6,
+      66.66666667,
+      5
+     ]
+    }
+   ]
+  },
+  "ai": [],
+  "landing": {
+   "totals": [
+    31,
+    25,
+    35.48387097,
+    8.25806452
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      15,
+      15,
+      40,
+      5.46666667
+     ]
+    },
+    {
+     "key": "/services/guest-wifi/",
+     "values": [
+      8,
+      2,
+      12.5,
+      13.375
+     ]
+    },
+    {
+     "key": "/blog/open-wifi-fines-russia/",
+     "values": [
+      3,
+      3,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/hotspot/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/contacts/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/equipment/",
+     "values": [
+      1,
+      1,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/pp-758-801/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "landing90": {
+   "totals": [
+    31,
+    25,
+    35.48387097,
+    8.25806452
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      15,
+      15,
+      40,
+      5.46666667
+     ]
+    },
+    {
+     "key": "/services/guest-wifi/",
+     "values": [
+      8,
+      2,
+      12.5,
+      13.375
+     ]
+    },
+    {
+     "key": "/blog/open-wifi-fines-russia/",
+     "values": [
+      3,
+      3,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/hotspot/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/contacts/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/equipment/",
+     "values": [
+      1,
+      1,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/pp-758-801/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "daily": {
+   "totals": [
+    31,
+    25
+   ],
+   "rows": [
+    {
+     "key": "2026-11-29",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-11-30",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-01",
+     "values": [
+      8,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-02",
+     "values": [
+      8,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-03",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-04",
+     "values": [
+      4,
+      4
+     ]
+    }
+   ]
+  },
+  "goalsAny": {
+   "totals": [
+    0
+   ],
+   "rows": []
+  },
+  "leads": {
+   "goals": []
+  }
+ }
+}
