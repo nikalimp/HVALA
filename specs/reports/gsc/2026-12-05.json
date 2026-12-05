@@ -1,6 +1,6 @@
 {
  "site": "https://hvalacloud.com/",
- "generated": "2026-12-05T05:45:05.375Z",
+ "generated": "2026-12-05T13:18:16.411Z",
  "period": {
   "current": [
    "2026-11-05",
@@ -3596,8 +3596,8 @@
  },
  "coverage": {
   "Страница отправлена и проиндексирована": 32,
-  "Обнаружена, не проиндексирована": 10,
-  "URL неизвестен Google": 5
+  "Обнаружена, не проиндексирована": 7,
+  "URL неизвестен Google": 8
  },
  "inspections": [
   {
@@ -4074,11 +4074,10 @@
    "url": "https://hvalacloud.com/glossary/pp-2607/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -4133,11 +4132,10 @@
    "url": "https://hvalacloud.com/blog/wifi-session-and-traffic-limits/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -4178,10 +4176,11 @@
    "url": "https://hvalacloud.com/blog/lost-guests-return-campaigns/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "URL неизвестен Google",
+   "coverageState": "Обнаружена, не проиндексирована",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -4205,11 +4204,10 @@
    "url": "https://hvalacloud.com/blog/o2o-conversions-guest-wifi/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -4227,21 +4225,21 @@
    "url": "https://hvalacloud.com/blog/wifi-law-compliance-checklist/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
    "url": "https://hvalacloud.com/glossary/lost-guests/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "URL неизвестен Google",
+   "coverageState": "Обнаружена, не проиндексирована",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
@@ -4259,11 +4257,10 @@
    "url": "https://hvalacloud.com/glossary/walled-garden/",
    "hasImpressions": false,
    "verdict": "NEUTRAL",
-   "coverageState": "Обнаружена, не проиндексирована",
+   "coverageState": "URL неизвестен Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
    "richResults": []
   },
   {
