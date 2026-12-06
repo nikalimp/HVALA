@@ -1,0 +1,39 @@
+{
+ "host": "global-hotspot.ru",
+ "date": "2026-12-05",
+ "url": "https://global-hotspot.ru/",
+ "title": "Wi-Fi авторизация по SMS, звонку или паспорту | Настройка 5 мин",
+ "description": "Идентификация и авторизация пользователей публичных сетей Wi-Fi. Работаем по всей России. Соответствие закону. Настройка на любом оборудовании за 5 минут. Низкие цены, оплата по счету или картой.",
+ "h1": "Выберите продукт",
+ "channels": [
+  "Telegram",
+  "VK"
+ ],
+ "counters": [
+  "Яндекс Метрика",
+  "Google Analytics",
+  "GTM",
+  "VK пиксель"
+ ],
+ "widgets": [
+  "Jivo",
+  "Блог/статьи"
+ ],
+ "schema": [
+  "BreadcrumbList",
+  "ListItem",
+  "Organization",
+  "ImageObject",
+  "WebPage",
+  "WebSite",
+  "SearchAction",
+  "AboutPage"
+ ],
+ "llms": false,
+ "generator": "All in One SEO (AIOSEO) 5.0.5.1",
+ "sitemap": true,
+ "pagesCount": 0,
+ "fresh90": 0,
+ "sections": [],
+ "pages": []
+}

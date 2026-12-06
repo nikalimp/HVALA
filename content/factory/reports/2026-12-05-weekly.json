@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "project": "HVALA",
+  "site": "https://hvalacloud.com/",
+  "period": [
+    "2026-11-05",
+    "2026-12-02"
+  ],
+  "kpi": [
+    {
+      "label": "Клики GSC (28д)",
+      "value": "2",
+      "note": "Google Search Console"
+    },
+    {
+      "label": "Показы GSC (28д)",
+      "value": "761",
+      "note": "позиция 13.8"
+    },
+    {
+      "label": "Лиды (Метрика)",
+      "value": "—",
+      "note": "bySource totals[0] / нет данных"
+    },
+    {
+      "label": "GEO",
+      "value": "—",
+      "note": "замер не выполнялся"
+    }
+  ],
+  "source": {
+    "gsc": "HVALA/specs/reports/gsc/2026-12-05.json",
+    "yandex": "HVALA/specs/reports/yandex/2026-12-05.json"
+  },
+  "note": "Боевой домен hvalacloud.com. Яндекс.Вебмастер: HOST_NOT_LOADED. Целей заявок в Метрике нет."
+}

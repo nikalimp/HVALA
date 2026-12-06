@@ -1,0 +1,174 @@
+{
+ "host": "clientpulse.ru",
+ "date": "2026-12-05",
+ "url": "https://clientpulse.ru/",
+ "title": "ClientPulse — CDP для онлайна и офлайна",
+ "description": "CDP ClientPulse: единый профиль клиента из Wi-Fi, MAC-радара и CRM. Рассылки и аналитика для офлайн-бизнеса в России.",
+ "h1": "Клиентские данные, которые приносят продажи",
+ "channels": [
+  "Telegram",
+  "VK"
+ ],
+ "counters": [
+  "Яндекс Метрика"
+ ],
+ "widgets": [
+  "Bitrix24",
+  "amoCRM",
+  "Кейсы/портфолио",
+  "Цены на сайте",
+  "Блог/статьи"
+ ],
+ "schema": [
+  "Organization",
+  "ImageObject",
+  "PostalAddress",
+  "ContactPoint",
+  "WebSite",
+  "SearchAction",
+  "EntryPoint",
+  "FAQPage",
+  "Question",
+  "Answer"
+ ],
+ "llms": true,
+ "generator": "Next.js",
+ "sitemap": true,
+ "pagesCount": 83,
+ "fresh90": 9,
+ "sections": [
+  [
+   "/features",
+   22
+  ],
+  [
+   "/blog",
+   13
+  ],
+  [
+   "/wiki",
+   11
+  ],
+  [
+   "/ratsiya",
+   8
+  ],
+  [
+   "/consent",
+   3
+  ],
+  [
+   "/usecases",
+   2
+  ],
+  [
+   "/openroaming",
+   2
+  ],
+  [
+   "/",
+   1
+  ],
+  [
+   "/cdp",
+   1
+  ],
+  [
+   "/price",
+   1
+  ],
+  [
+   "/contacts",
+   1
+  ],
+  [
+   "/about",
+   1
+  ]
+ ],
+ "pages": [
+  "https://clientpulse.ru",
+  "https://clientpulse.ru/cdp",
+  "https://clientpulse.ru/wiki",
+  "https://clientpulse.ru/features",
+  "https://clientpulse.ru/price",
+  "https://clientpulse.ru/blog",
+  "https://clientpulse.ru/contacts",
+  "https://clientpulse.ru/about",
+  "https://clientpulse.ru/industries",
+  "https://clientpulse.ru/usecases",
+  "https://clientpulse.ru/usecases/wifi-na-ostanovkah-lenoblasti",
+  "https://clientpulse.ru/partners",
+  "https://clientpulse.ru/openroaming",
+  "https://clientpulse.ru/openroaming/pricing",
+  "https://clientpulse.ru/openroaming-usermanual",
+  "https://clientpulse.ru/flytag",
+  "https://clientpulse.ru/flytag-door",
+  "https://clientpulse.ru/podklyuchenie-flytag-door-came-g4000",
+  "https://clientpulse.ru/sravnenie-ble-gsm-wifi-moduli-vorota",
+  "https://clientpulse.ru/zamena-pultov-du-na-smartfon",
+  "https://clientpulse.ru/sovmestimost-flytag-door",
+  "https://clientpulse.ru/troubleshooting-flytag-door",
+  "https://clientpulse.ru/keysy-flytag-door",
+  "https://clientpulse.ru/ratsiya",
+  "https://clientpulse.ru/ratsiya/sravnenie",
+  "https://clientpulse.ru/ratsiya/zello-analog",
+  "https://clientpulse.ru/ratsiya/dlya-restorana",
+  "https://clientpulse.ru/ratsiya/dlya-magazina",
+  "https://clientpulse.ru/ratsiya/dlya-sklada",
+  "https://clientpulse.ru/ratsiya/dlya-otelya",
+  "https://clientpulse.ru/ratsiya/api",
+  "https://clientpulse.ru/customeranalytics",
+  "https://clientpulse.ru/supertargeting",
+  "https://clientpulse.ru/app",
+  "https://clientpulse.ru/guides",
+  "https://clientpulse.ru/privacy",
+  "https://clientpulse.ru/consent",
+  "https://clientpulse.ru/consent/rassylki",
+  "https://clientpulse.ru/consent/cookies",
+  "https://clientpulse.ru/oferta",
+  "https://clientpulse.ru/features/guestwifi",
+  "https://clientpulse.ru/features/mac-radar",
+  "https://clientpulse.ru/features/javascript-site",
+  "https://clientpulse.ru/features/ip-telephony",
+  "https://clientpulse.ru/features/sms",
+  "https://clientpulse.ru/features/amocrm",
+  "https://clientpulse.ru/features/bitrix24",
+  "https://clientpulse.ru/features/loyalty-uds",
+  "https://clientpulse.ru/features/lead-capture-forms",
+  "https://clientpulse.ru/features/segment-constructor",
+  "https://clientpulse.ru/features/datalake",
+  "https://clientpulse.ru/features/feedback-service",
+  "https://clientpulse.ru/features/booking",
+  "https://clientpulse.ru/features/crm-marketing",
+  "https://clientpulse.ru/features/mobile-loyalty",
+  "https://clientpulse.ru/features/marketing-automation",
+  "https://clientpulse.ru/features/mailing-automation",
+  "https://clientpulse.ru/features/captive-portal-keenetic",
+  "https://clientpulse.ru/features/popups",
+  "https://clientpulse.ru/features/mobile-push",
+  "https://clientpulse.ru/features/email-builder",
+  "https://clientpulse.ru/blog/zachem-biznesu-cdp",
+  "https://clientpulse.ru/blog/wifly-transformation",
+  "https://clientpulse.ru/blog/strangers-to-customers",
+  "https://clientpulse.ru/blog/integration-bitrix24",
+  "https://clientpulse.ru/blog/imessage-for-business",
+  "https://clientpulse.ru/blog/chto-takoe-cdp-platforma",
+  "https://clientpulse.ru/blog/cdp-sistema-dlya-biznesa",
+  "https://clientpulse.ru/blog/wifly-openroaming-launch",
+  "https://clientpulse.ru/blog/wifi-targeting-dlya-biznesa",
+  "https://clientpulse.ru/blog/cdp-dlya-klinik",
+  "https://clientpulse.ru/blog/pochemu-gostevoy-wifi-ne-rabotaet",
+  "https://clientpulse.ru/blog/cdp-dlya-restorana",
+  "https://clientpulse.ru/wiki/konstruktor-privetstvennyh-stranic-dizajn",
+  "https://clientpulse.ru/wiki/promo-stranicy-bannery-i-akcionnye-stranicy",
+  "https://clientpulse.ru/wiki/statistika-avtorizacii-i-mac-radar",
+  "https://clientpulse.ru/wiki/cdp-edinyj-profil",
+  "https://clientpulse.ru/wiki/pervyj-segment-za-5-minut",
+  "https://clientpulse.ru/wiki/trigger-sms-posle-vizita",
+  "https://clientpulse.ru/wiki/nastrojka-mikrotik-captive-portal",
+  "https://clientpulse.ru/wiki/nastrojka-keenetic-captive-portal",
+  "https://clientpulse.ru/wiki/avtorizaciya-wifi-gosuslugi",
+  "https://clientpulse.ru/wiki/sovmestimoe-oborudovanie"
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "host": "wi-fi.click",
+ "date": "2026-12-05",
+ "url": "https://wi-fi.click/",
+ "title": "Система Wi-Fi авторизации для бизнеса — Wi-Fi.Click",
+ "description": "Компания Wi-Fi.Click предлагает организацию публичного WiFi по закону РФ. Защита от штрафов. Беспроводной интернет для бизнеса по 97-ФЗ, 758-ПП и 152-ФЗ: гостиницы, рестораны, мероприятия и рекламные цели.",
+ "h1": "Wi-Fi.Click — российская интеллектуальная платформа публичного Wi-Fi*",
+ "channels": [
+  "Telegram",
+  "VK",
+  "VC.ru"
+ ],
+ "counters": [
+  "Яндекс Метрика",
+  "GTM"
+ ],
+ "widgets": [
+  "Блог/статьи"
+ ],
+ "schema": [
+  "Organization",
+  "ImageObject",
+  "ContactPoint",
+  "PostalAddress"
+ ],
+ "llms": true,
+ "generator": "WordPress",
+ "sitemap": true,
+ "pagesCount": 116,
+ "fresh90": 61,
+ "sections": [
+  [
+   "/support",
+   24
+  ],
+  [
+   "/uslugi",
+   13
+  ],
+  [
+   "/produkty",
+   9
+  ],
+  [
+   "/partneram",
+   4
+  ],
+  [
+   "/",
+   1
+  ],
+  [
+   "/preimuschestva-avtomaticheskoy-avtorizacii-wi-fi-dlya-biznes",
+   1
+  ],
+  [
+   "/kak-identifikaciya-polzovateley-wi-fi-pomogaet-v-marketinge",
+   1
+  ],
+  [
+   "/%d0%b0%d0%bd%d0%b0%d0%bb%d0%b8%d1%82%d0%b8%d0%ba%d0%b0-%d0%bf%d0%be%d1%81%d0%b5%d1%82%d0%b8%d1%82%d0%b5%d0%bb%d0%b5%d0%b9-%d0%bc%d0%b0%d0%b3%d0%b0%d0%b7%d0%b8%d0%bd%d0%b0-%d0%ba%d0%b0%d0%ba-%d1%83",
+   1
+  ],
+  [
+   "/%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-wi-fi-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81%d0%b0-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b0-%d0%b8-%d0%bf%d1%80%d0%b5",
+   1
+  ],
+  [
+   "/%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-wi-fi-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81%d0%b0-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b0-%d0%b8-%d0%bf%d0%be%d0%bb",
+   1
+  ],
+  [
+   "/kontent-filtracziya-interneta-dlya-biz",
+   1
+  ],
+  [
+   "/kontent-filtracziya-interneta-bezopa",
+   1
+  ]
+ ],
+ "pages": [
+  "https://wi-fi.click/",
+  "https://wi-fi.click/preimuschestva-avtomaticheskoy-avtorizacii-wi-fi-dlya-biznes/",
+  "https://wi-fi.click/kak-identifikaciya-polzovateley-wi-fi-pomogaet-v-marketinge/",
+  "https://wi-fi.click/%d0%b0%d0%bd%d0%b0%d0%bb%d0%b8%d1%82%d0%b8%d0%ba%d0%b0-%d0%bf%d0%be%d1%81%d0%b5%d1%82%d0%b8%d1%82%d0%b5%d0%bb%d0%b5%d0%b9-%d0%bc%d0%b0%d0%b3%d0%b0%d0%b7%d0%b8%d0%bd%d0%b0-%d0%ba%d0%b0%d0%ba-%d1%83/",
+  "https://wi-fi.click/%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-wi-fi-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81%d0%b0-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b0-%d0%b8-%d0%bf%d1%80%d0%b5/",
+  "https://wi-fi.click/%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-wi-fi-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81%d0%b0-%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b0-%d0%b8-%d0%bf%d0%be%d0%bb/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-dlya-biz/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-bezopa/",
+  "https://wi-fi.click/gostevoj-wi-fi-dlya-biznesa-kak-nastroit-i/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-prak/",
+  "https://wi-fi.click/kak-vnedrit-gostevoj-wi-fi-dlya-biznesa-po/",
+  "https://wi-fi.click/chto-takoe-intellektualnaya-wi-fi-sistema-i-kak-ona-rabotaet/",
+  "https://wi-fi.click/kak-vybrat-kontent-filtr-dlya-biznes/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-shagi/",
+  "https://wi-fi.click/kak-nastroit-gostevoj-wi-fi-dlya-biznesa-p/",
+  "https://wi-fi.click/kak-nastroit-gostevoj-wi-fi-v-biznese-posh/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-kak-vyb/",
+  "https://wi-fi.click/gostevoj-wi-fi-dlya-biznesa-nastrojka-i-zashh/",
+  "https://wi-fi.click/wi-fi-click-idealnoe-reshenie-dlya-kafe-i-restoranov/",
+  "https://wi-fi.click/kak-nastroit-kontent-filtracziyu-interneta-v-biznese/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-kak-uluchshit-biznes/",
+  "https://wi-fi.click/gostevoj-wi-fi-dlya-biznesa-nastrojka-i-preimushhestva/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-dlya-biznesa-bezopasnost-i-zakon/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-kak-uluchshit-biznes-2/",
+  "https://wi-fi.click/gostevoj-wi-fi-dlya-biznesa-nastrojka-i-polza-za-5-shagov/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-rukovodstvo-dlya-biznesa/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-shagi-k-uvelicheniyu-pribyli/",
+  "https://wi-fi.click/gostevoj-wifi-dlya-biznesa-kak-obespechit-bezopasnost-i-udobstvo/",
+  "https://wi-fi.click/kontent-filtracziya-dlya-biznesa-kak-zashhitit-wi-fi-set/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-uluchshite-biznes-s-dannymi-wi-fi/",
+  "https://wi-fi.click/kak-nastroit-gostevoj-wi-fi-dlya-biznesa-poshagovoe-rukovodstvo/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-dlya-biznesa-poshagovoe-rukovodstvo/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-kak-uluchshit-prodazhi/",
+  "https://wi-fi.click/gostevoj-wi-fi-dlya-biznesa-nastrojka-i-preimushhestva-2/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-dlya-biznesa-zashhita-i-zakon/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-kak-uluchshit-biznes-3/",
+  "https://wi-fi.click/gostevoj-wi-fi-dlya-biznesa-nastrojka-i-polza/",
+  "https://wi-fi.click/kak-nastroit-kontent-filtracziyu-wi-fi-dlya-biznesa-shagi-i-sovety/",
+  "https://wi-fi.click/analitika-posetitelej-magazina-poshagovoe-rukovodstvo/",
+  "https://wi-fi.click/gostevoj-wi-fi-dlya-biznesa-nastrojka-i-optimizacziya/",
+  "https://wi-fi.click/kontent-filtracziya-interneta-dlya-biznesa-kak-zashhitit-set/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/autoreboot/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/ip-binding/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/nastrojka-watchdog-na-mikrotik/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/mikrotik-hard-reset/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/kratko-o-vi/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/zyxel-keenetic/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/dostup-bez-avtorizacii-openwrt/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/mikrotik-usb-modem/",
+  "https://wi-fi.click/pravila-polgoda-bez-registratcii/",
+  "https://wi-fi.click/contacts/",
+  "https://wi-fi.click/partneram/",
+  "https://wi-fi.click/partneram/operatoram-svyazi/",
+  "https://wi-fi.click/partneram/reklamodatelyam/",
+  "https://wi-fi.click/partneram/sotrudnichestvo/",
+  "https://wi-fi.click/produkty/",
+  "https://wi-fi.click/produkty/avtorizacija-polzovatelej-wi-fi/",
+  "https://wi-fi.click/produkty/identifikaciya-polzovateley-wi-fi/",
+  "https://wi-fi.click/produkty/uslugi-svyazi/",
+  "https://wi-fi.click/produkty/wi-fi-dannie/",
+  "https://wi-fi.click/produkty/wi-fi-skaner-dannyh/",
+  "https://wi-fi.click/produkty/wi-fi-terminaloplaty-zakaza/",
+  "https://wi-fi.click/support/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/%d0%bd%d0%b0%d1%81%d1%82%d1%80%d0%be%d0%b9%d0%ba%d0%b0-%d0%be%d0%b1%d0%be%d1%80%d1%83%d0%b4%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d1%8f-keenetic/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/capsman/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/hotspot-schedule/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/linux-hotspot/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/mikrotik-unifi/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/snr/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/tp-link/",
+  "https://wi-fi.click/support/varianty-tehpodderzhki/",
+  "https://wi-fi.click/tarify/",
+  "https://wi-fi.click/uslugi/software-development/",
+  "https://wi-fi.click/uslugi/wi-fi-fitnes-centrov-i-salonov-krasoty/",
+  "https://wi-fi.click/uslugi/wifi-dlya-obrazovatelnyh-uchrezhdenij/",
+  "https://wi-fi.click/%d1%81%d0%b1%d0%be%d1%80-%d0%ba%d0%bb%d0%b8%d0%b5%d0%bd%d1%82%d1%81%d0%ba%d0%be%d0%b9-%d0%b1%d0%b0%d0%b7%d1%8b-%d1%87%d0%b5%d1%80%d0%b5%d0%b7-wi-fi/",
+  "https://wi-fi.click/%d1%80%d0%b5%d0%ba%d0%bb%d0%b0%d0%bc%d0%b0-%d0%bf%d1%80%d0%b8-%d0%bf%d0%be%d0%b4%d0%ba%d0%bb%d1%8e%d1%87%d0%b5%d0%bd%d0%b8%d0%b8-%d0%ba-wi-fi/",
+  "https://wi-fi.click/%d0%ba%d0%b0%d0%ba-%d0%b8%d0%b7%d0%b1%d0%b5%d0%b6%d0%b0%d1%82%d1%8c-%d1%88%d1%82%d1%80%d0%b0%d1%84%d0%be%d0%b2-%d0%b7%d0%b0-wi-fi/",
+  "https://wi-fi.click/%d0%b8%d0%b4%d0%b5%d0%bd%d1%82%d0%b8%d1%84%d0%b8%d0%ba%d0%b0%d1%86%d0%b8%d1%8f-%d0%ba%d0%bb%d0%b8%d0%b5%d0%bd%d1%82%d0%be%d0%b2-%d0%b2-%d0%ba%d0%b0%d1%84%d0%b5/",
+  "https://wi-fi.click/%d0%b8%d0%b4%d0%b5%d0%bd%d1%82%d0%b8%d1%84%d0%b8%d0%ba%d0%b0%d1%86%d0%b8%d1%8f-%d0%bf%d0%be-152-%d1%84%d0%b7/",
+  "https://wi-fi.click/%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-wi-fi-%d0%b4%d0%bb%d1%8f-%d1%82%d1%86/",
+  "https://wi-fi.click/%d0%ba%d0%b0%d0%ba-%d0%bf%d0%be%d0%b4%d0%ba%d0%bb%d1%8e%d1%87%d0%b8%d1%82%d1%8c-%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-wi-fi/",
+  "https://wi-fi.click/%d1%82%d1%80%d0%b5%d0%b1%d0%be%d0%b2%d0%b0%d0%bd%d0%b8%d1%8f-%d0%ba-wi-fi-%d0%bf%d0%be-152-%d1%84%d0%b7/",
+  "https://wi-fi.click/%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-wi-fi-%d0%b4%d0%bb%d1%8f-%d0%b3%d0%be%d1%81%d1%82%d0%b8%d0%bd%d0%b8%d1%86/",
+  "https://wi-fi.click/%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%b9-%d0%b8%d0%bd%d1%82%d0%b5%d1%80%d0%bd%d0%b5%d1%82-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81%d0%b0/",
+  "https://wi-fi.click/%d0%b7%d0%b0%d0%ba%d0%be%d0%bd-%d0%be-%d0%b3%d0%be%d1%81%d1%82%d0%b5%d0%b2%d0%be%d0%bc-wi-fi/",
+  "https://wi-fi.click/wi-fi-%d0%b4%d0%bb%d1%8f-%d0%b1%d0%b8%d0%b7%d0%bd%d0%b5%d1%81%d0%b0/",
+  "https://wi-fi.click/privacy/",
+  "https://wi-fi.click/consent/",
+  "https://wi-fi.click/offer/",
+  "https://wi-fi.click/terms/",
+  "https://wi-fi.click/blog/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/pfsense/",
+  "https://wi-fi.click/about-us/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/openwrt/",
+  "https://wi-fi.click/podvodnie-kamni-publichnih-wi-fi/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/openvpn-server-mikrotik/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/dd-wrt/",
+  "https://wi-fi.click/uslugi/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-restoranov/",
+  "https://wi-fi.click/uslugi/wi-fi-v-ofis/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-biznes-centrov/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-gipermarketov/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-vystavok-i-meropriyatiy/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-bankov/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-otelei-i-gostinic/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-torgovyh-centrov/",
+  "https://wi-fi.click/uslugi/wi-fi-dlya-avtozapravok/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/mikrotik/",
+  "https://wi-fi.click/support/nastroika-marshrutizatorov/capsman-2-ssid/",
+  "https://wi-fi.click/docs/",
+  "https://wi-fi.click/vozmozhnosti/",
+  "https://wi-fi.click/produkty/wi-fi-click-s-modulem-radius/",
+  "https://wi-fi.click/produkty/content-control-software/",
+  "https://wi-fi.click/docs-wi-fi-click/"
+ ]
+}
