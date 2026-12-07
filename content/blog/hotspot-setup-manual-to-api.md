@@ -1,7 +1,7 @@
 ---
 title: "Настройка Hotspot на роутере: от мастера RouterOS до API"
 description: "Как настроить гостевой Hotspot вручную, проверить вход и собрать конфигурации через RouterOS API. План для одного заведения и сети точек."
-date: "2026-12-07"
+date: 2026-12-07
 cover: /blog/hotspot-setup-manual-to-api/cover.jpg
 coverAlt: "Путь от настройки одного Hotspot до сверки конфигураций сети"
 rubric: "Оборудование"
