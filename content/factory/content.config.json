@@ -96,10 +96,11 @@
   },
   "channels": {
     "runner": "ci",
-    "telegram": "",
-    "telegram_public": "",
+    "telegram": "@hvalacloud",
+    "telegram_public": "https://t.me/s/hvalacloud",
     "max": null,
-    "enabled": false
+    "enabled": true,
+    "bot": "@nikalimpbot"
   },
   "notify": "telegram_bot",
   "analytics": {
