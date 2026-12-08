@@ -1,7 +1,7 @@
 ---
 title: "Walled Garden в MikroTik: что открыть до входа в Wi-Fi"
 description: "Как настроить Walled Garden и Walled Garden IP List для гостевого портала MikroTik, проверить внешние зависимости и сохранить границы доступа."
-date: "2026-12-08"
+date: 2026-12-08
 cover: /blog/walled-garden-ip-list-setup/cover.jpg
 coverAlt: "Список адресов, доступных гостю до входа в Wi-Fi"
 rubric: "Оборудование"
