@@ -1,7 +1,7 @@
 ---
 title: "HotSpot MikroTik: idle-timeout, session-timeout и MAC-cookie"
 description: "Как выбрать таймеры HotSpot MikroTik, настроить повторный вход и проверить, что гостевой Wi-Fi сохраняет сессию ровно столько, сколько нужно."
-date: "2026-12-10"
+date: 2026-12-10
 cover: /blog/hotspot-timeouts-mac-cookies/cover.jpg
 coverAlt: "Таймеры гостевой сессии и повторный вход по MAC-cookie"
 rubric: "Оборудование"

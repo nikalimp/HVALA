@@ -1,7 +1,7 @@
 ---
 title: "Как работает Captive Portal на Android и iOS"
 description: "Как Android и iPhone определяют Captive Portal, почему окно входа не открывается и как проверить Wi-Fi от подключения до выхода в интернет."
-date: "2026-12-09"
+date: 2026-12-09
 cover: /blog/captive-portal-android-ios-guide/cover.jpg
 coverAlt: "Обнаружение гостевого портала на Android и iPhone"
 rubric: "Оборудование"
