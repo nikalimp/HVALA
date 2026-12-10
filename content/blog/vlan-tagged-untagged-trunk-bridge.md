@@ -1,7 +1,7 @@
 ---
 title: "VLAN и trunk в MikroTik: чек-лист изоляции гостевого Wi-Fi"
 description: "Чек-лист VLAN для гостевого Wi-Fi: как сверить tagged, untagged, PVID и trunk на MikroTik и проверить изоляцию от касс и сети управления."
-date: "2026-12-11"
+date: 2026-12-11
 cover: /blog/vlan-tagged-untagged-trunk-bridge/cover.jpg
 coverAlt: "Гостевой и кассовый сегменты с разными VLAN"
 rubric: "Оборудование"
