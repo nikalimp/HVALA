@@ -1,0 +1,842 @@
+{
+ "host": "hvalacloud.com",
+ "generated": "2026-12-12T19:34:10.844Z",
+ "period": [
+  "2026-11-14",
+  "2026-12-11"
+ ],
+ "webmaster": {
+  "host": "https://hvalacloud.com/",
+  "sitemapAdded": {
+   "url": "https://hvalacloud.com/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
+  "candidates": [
+   "https://hvalacloud.com/ verified=true"
+  ],
+  "summary": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/summary: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "queries": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/search-queries/popular: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "history": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/search-queries/all/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "indexing": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/indexing/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "inSearch": {
+   "error": "404 https://api.webmaster.yandex.net/v4/user/120314602/hosts/https%3Ahvalacloud.com%3A443/search-urls/in-search/history: {\"host_id\":null,\"error_message\":\"Host \\\"https:hvalacloud.com:443\\\" is not loaded in Ya.Webmaster yet\",\"error_code\":\"HOST_NOT_LOADED\"}"
+  },
+  "sitemaps": {
+   "sitemaps": []
+  },
+  "diagnostics": {
+   "problems": {
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": "2026-12-08T10:13:58.295+03:00"
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "PRESENT",
+     "last_state_update": "2026-12-12T22:05:30.610+03:00"
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    }
+   }
+  }
+ },
+ "metrika": {
+  "counter": {
+   "id": 114491110,
+   "site": "hvalacloud.com",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    88,
+    76,
+    46.59090909,
+    23.93181818
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      57,
+      55,
+      61.40350877,
+      12.68421053
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      19,
+      18,
+      31.57894737,
+      34.94736842
+     ]
+    },
+    {
+     "key": "Internal traffic",
+     "values": [
+      11,
+      2,
+      0,
+      63.18181818
+     ]
+    },
+    {
+     "key": "Link traffic",
+     "values": [
+      1,
+      1,
+      0,
+      24
+     ]
+    }
+   ]
+  },
+  "referers": {
+   "totals": [
+    31,
+    21,
+    19.35483871,
+    44.61290323
+   ],
+   "rows": [
+    {
+     "key": "google.com",
+     "values": [
+      17,
+      16,
+      35.29411765,
+      36.35294118
+     ]
+    },
+    {
+     "key": "hvalacloud.com",
+     "values": [
+      11,
+      2,
+      0,
+      63.18181818
+     ]
+    },
+    {
+     "key": "yandex.ru",
+     "values": [
+      2,
+      2,
+      0,
+      23
+     ]
+    },
+    {
+     "key": "alice.yandex.ru",
+     "values": [
+      1,
+      1,
+      0,
+      24
+     ]
+    }
+   ]
+  },
+  "ai": [
+   {
+    "key": "alice.yandex.ru",
+    "values": [
+     1,
+     1,
+     0,
+     24
+    ]
+   }
+  ],
+  "landing": {
+   "totals": [
+    88,
+    76,
+    46.59090909,
+    23.93181818
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      38,
+      36,
+      31.57894737,
+      32.78947368
+     ]
+    },
+    {
+     "key": "/services/guest-wifi/",
+     "values": [
+      12,
+      3,
+      16.66666667,
+      12.75
+     ]
+    },
+    {
+     "key": "/blog/open-wifi-fines-russia/",
+     "values": [
+      6,
+      5,
+      33.33333333,
+      10
+     ]
+    },
+    {
+     "key": "/privacy-policy/",
+     "values": [
+      3,
+      3,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-setup-mistakes/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/one-time-payment-vs-subscription/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/wifi-law-compliance-checklist/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/contacts/",
+     "values": [
+      2,
+      2,
+      50,
+      271
+     ]
+    },
+    {
+     "key": "/event",
+     "values": [
+      2,
+      2,
+      50,
+      8
+     ]
+    },
+    {
+     "key": "/glossary/hotspot/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mac-address/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/glossary/pp-758-801/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/walled-garden/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/wifi-authorization/",
+     "values": [
+      2,
+      2,
+      0,
+      18.5
+     ]
+    },
+    {
+     "key": "/glossary/wifi-session-limits/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-guest-database/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/equipment/",
+     "values": [
+      1,
+      1,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/lost-guests/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mesh-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/ssid/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/vlan-trunk-bridge/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/services/event-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "landing90": {
+   "totals": [
+    88,
+    76,
+    46.59090909,
+    23.93181818
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      38,
+      36,
+      31.57894737,
+      32.78947368
+     ]
+    },
+    {
+     "key": "/services/guest-wifi/",
+     "values": [
+      12,
+      3,
+      16.66666667,
+      12.75
+     ]
+    },
+    {
+     "key": "/blog/open-wifi-fines-russia/",
+     "values": [
+      6,
+      5,
+      33.33333333,
+      10
+     ]
+    },
+    {
+     "key": "/privacy-policy/",
+     "values": [
+      3,
+      3,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-setup-mistakes/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/one-time-payment-vs-subscription/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/wifi-law-compliance-checklist/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/contacts/",
+     "values": [
+      2,
+      2,
+      50,
+      271
+     ]
+    },
+    {
+     "key": "/event",
+     "values": [
+      2,
+      2,
+      50,
+      8
+     ]
+    },
+    {
+     "key": "/glossary/hotspot/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mac-address/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/glossary/pp-758-801/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/walled-garden/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/wifi-authorization/",
+     "values": [
+      2,
+      2,
+      0,
+      18.5
+     ]
+    },
+    {
+     "key": "/glossary/wifi-session-limits/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-guest-database/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/equipment/",
+     "values": [
+      1,
+      1,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/glossary/lost-guests/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mesh-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/ssid/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/vlan-trunk-bridge/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/services/event-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "daily": {
+   "totals": [
+    88,
+    76
+   ],
+   "rows": [
+    {
+     "key": "2026-11-29",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-11-30",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-01",
+     "values": [
+      8,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-02",
+     "values": [
+      8,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-03",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-04",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-05",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-06",
+     "values": [
+      7,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-07",
+     "values": [
+      6,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-08",
+     "values": [
+      10,
+      10
+     ]
+    },
+    {
+     "key": "2026-12-09",
+     "values": [
+      14,
+      13
+     ]
+    },
+    {
+     "key": "2026-12-10",
+     "values": [
+      8,
+      8
+     ]
+    },
+    {
+     "key": "2026-12-11",
+     "values": [
+      8,
+      8
+     ]
+    }
+   ]
+  },
+  "goalsAny": {
+   "totals": [
+    0
+   ],
+   "rows": []
+  },
+  "leads": {
+   "goals": []
+  }
+ }
+}
