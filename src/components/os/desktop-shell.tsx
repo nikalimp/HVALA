@@ -17,9 +17,18 @@ import { Logo } from "@/components/logo";
 import { cn } from "@/lib/utils";
 import { AppGlyph } from "./icons";
 import { StatsWidgets } from "./stats-widgets";
-import {
-  CalendarApp, CasesApp, DirectionsApp, GalleryApp, Launchpad, MailApp, MessagesApp, ToolsApp, TrashApp, type Entry,
-} from "./apps";
+import dynamic from "next/dynamic";
+import type { Entry } from "./apps";
+
+const CalendarApp = dynamic(() => import("./apps").then((module) => module.CalendarApp));
+const CasesApp = dynamic(() => import("./apps").then((module) => module.CasesApp));
+const DirectionsApp = dynamic(() => import("./apps").then((module) => module.DirectionsApp));
+const GalleryApp = dynamic(() => import("./apps").then((module) => module.GalleryApp));
+const Launchpad = dynamic(() => import("./apps").then((module) => module.Launchpad));
+const MailApp = dynamic(() => import("./apps").then((module) => module.MailApp));
+const MessagesApp = dynamic(() => import("./apps").then((module) => module.MessagesApp));
+const ToolsApp = dynamic(() => import("./apps").then((module) => module.ToolsApp));
+const TrashApp = dynamic(() => import("./apps").then((module) => module.TrashApp));
 
 type Win = {
   key: string;
