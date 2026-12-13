@@ -123,8 +123,10 @@
 @media (prefers-reduced-motion: no-preference) {
   .app-tile { transition: transform .15s ease-out, border-color .15s; }
   .dock .desktop-app:hover .app-tile, .dock .desktop-app:focus-visible .app-tile { transform: translateY(-6px) scale(1.15); }
-  .desktop .window { animation: window-open .2s ease-out both; }
-  .desktop .window + .window { animation-delay: .08s; }
+  @media (min-width: 1024px) {
+    .desktop .window { animation: window-open .2s ease-out both; }
+    .desktop .window + .window { animation-delay: .08s; }
+  }
 }
 @keyframes window-open { from { opacity: 0; transform: translateY(8px) scale(.985); } }
 
