@@ -1,6 +1,6 @@
 import { Logo } from "./logo";
 
-// Загрузочный экран в стиле ОС: логотип и полоса загрузки, ~1,5 с. Только при первом заходе за сессию
+// Короткий загрузочный экран в стиле ОС на десктопе. Только при первом заходе за сессию
 // (скрипт в <head> ставит класс .booted, если экран уже показывали). Работает без JavaScript —
 // исчезает по CSS-анимации, поэтому контент никогда не остаётся закрытым. Для экранных читалок скрыт.
 export const bootScript = `(function(){try{if(sessionStorage.getItem('hvala-boot'))document.documentElement.classList.add('booted');else sessionStorage.setItem('hvala-boot','1')}catch(e){}})()`;
