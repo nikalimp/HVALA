@@ -3,6 +3,7 @@ import { site } from "@/content/site";
 import { services } from "@/content/services";
 import { glossaryTerms } from "@/content/glossary";
 import { equipmentVendors } from "@/content/equipment";
+import { cities } from "@/content/cities";
 import { about, home } from "@/content/home";
 import { getPosts } from "./posts";
 
@@ -40,6 +41,10 @@ ${glossaryTerms.map((t) => `- [${t.term}](${site.url}/glossary/${t.slug}/): ${t.
 ## Совместимое оборудование
 - [Оборудование для гостевого Wi-Fi](${site.url}/equipment/): особенности настройки Hotspot на MikroTik, Cisco, Ubiquiti, TP-Link и других вендорах
 ${equipmentVendors.map((v) => `- [${v.name}](${site.url}/equipment/${v.slug}/): ${v.metaDescription}`).join("\n")}
+
+## Города присутствия
+- [Гостевой Wi-Fi в городах России](${site.url}/cities/): условия подключения и особенности настройки по городам
+${cities.map((c) => `- [${c.name}](${site.url}/cities/${c.slug}/): ${c.metaDescription}`).join("\n")}
 ${site.features.advertising ? `## Форматы рекламы
 - [Форматы рекламы](${site.url}/#formats): Fullscreen, Action banner, Survey banner, 2 Level Banner — оплата за показы (CPM)
 ` : ""}

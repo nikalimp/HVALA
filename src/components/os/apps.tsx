@@ -9,6 +9,7 @@ import { caseGroups, caseTags, cases, formats, pageApps, trashFiles, type CaseIt
 import { AppGlyph } from "./icons";
 import { ConsentCheckbox } from "@/components/consent-checkbox";
 import { Button } from "@/components/ui/button";
+import { reachGoal } from "@/lib/metrika";
 import { cn } from "@/lib/utils";
 
 export type OpenFn = (id: string, payload?: string) => void;
@@ -131,6 +132,8 @@ export function MailApp({ payload }: { payload?: string }) {
       className="flex h-full min-h-0 flex-col text-sm"
       onSubmit={(e) => {
         e.preventDefault();
+        const direction = String(new FormData(formRef.current!).get("direction") ?? "");
+        reachGoal("lead", { channel: "email", direction });
         location.href = `mailto:${email}?subject=${encodeURIComponent("Заявка с сайта HVALA")}&body=${encodeURIComponent(text())}`;
       }}
     >
@@ -138,7 +141,13 @@ export function MailApp({ payload }: { payload?: string }) {
         <Button type="submit" size="sm"><Send />Отправить письмо</Button>
         <Button
           type="button" size="sm" variant="outline"
-          onClick={async () => { if (!formRef.current?.reportValidity()) return; await copy(text()); window.open(tg, "_blank", "noopener"); }}
+          onClick={async () => {
+            if (!formRef.current?.reportValidity()) return;
+            const direction = String(new FormData(formRef.current).get("direction") ?? "");
+            reachGoal("lead", { channel: "telegram", direction });
+            await copy(text());
+            window.open(tg, "_blank", "noopener");
+          }}
         >Написать в Telegram</Button>
         <Button type="button" size="sm" variant="ghost" onClick={async () => { setCopied(await copy(email)); }}><Copy />{copied ? "Скопировано" : "Скопировать адрес"}</Button>
       </div>
@@ -200,9 +209,9 @@ export function CalendarApp() {
       </div>
       <p className="mt-4 flex items-center gap-2 text-muted-foreground"><span className="size-2 rounded-full bg-success" aria-hidden />Покажем, как работает HVALA для вашей задачи</p>
       <div className="mt-3 flex flex-wrap gap-2">
-        <Button size="sm" disabled={!picked} onClick={async () => { await copy(msg); window.open(tg, "_blank", "noopener"); }}>{picked ? `Созвон ${label} — Telegram` : "Выберите дату"}</Button>
+        <Button size="sm" disabled={!picked} onClick={async () => { reachGoal("lead", { channel: "calendar_telegram" }); await copy(msg); window.open(tg, "_blank", "noopener"); }}>{picked ? `Созвон ${label} — Telegram` : "Выберите дату"}</Button>
         <Button size="sm" variant="outline" disabled={!picked} asChild={!!picked}>
-          {picked ? <a href={`mailto:${email}?subject=${encodeURIComponent("Созвон-демо HVALA")}&body=${encodeURIComponent(msg)}`}>Письмом</a> : <span>Письмом</span>}
+          {picked ? <a href={`mailto:${email}?subject=${encodeURIComponent("Созвон-демо HVALA")}&body=${encodeURIComponent(msg)}`} onClick={() => reachGoal("lead", { channel: "calendar_email" })}>Письмом</a> : <span>Письмом</span>}
         </Button>
       </div>
       <p className="mt-2 text-xs text-muted-foreground">Менеджер подтвердит время. Telegram: текст скопируется — вставьте его в чат.</p>
@@ -239,7 +248,7 @@ export function MessagesApp({ payload }: { payload?: string }) {
       </div>
       <form
         className="flex items-center gap-2 border-t px-3 py-2"
-        onSubmit={async (e) => { e.preventDefault(); if (!draft.trim()) return; setLog((l) => [...l, { me: true, text: draft }, { me: false, text: "Текст скопирован — вставьте его в чат с менеджером в Telegram, он ответит." }]); await copy(draft); window.open(tg, "_blank", "noopener"); setDraft(""); }}
+        onSubmit={async (e) => { e.preventDefault(); if (!draft.trim()) return; reachGoal("lead", { channel: "messages_telegram" }); setLog((l) => [...l, { me: true, text: draft }, { me: false, text: "Текст скопирован — вставьте его в чат с менеджером в Telegram, он ответит." }]); await copy(draft); window.open(tg, "_blank", "noopener"); setDraft(""); }}
       >
         <label className="flex-1"><span className="sr-only">Сообщение менеджеру</span>
           <input value={draft} onChange={(e) => setDraft(e.target.value)} placeholder="Сообщение менеджеру" className="w-full rounded-full border bg-background px-3 py-1.5 outline-none focus-visible:ring-2 focus-visible:ring-ring/50" />
