@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
   Award, Briefcase, ChartColumn, Check, ClipboardList, Cpu, CreditCard, Crosshair, ExternalLink, FileText, Gamepad2, GraduationCap,
@@ -154,6 +155,27 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <h2 className="mb-8 text-center text-3xl sm:text-4xl font-semibold tracking-tight">Связанные направления</h2>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => <ServiceCard key={r.slug} s={r} />)}
+            </div>
+            <div className="mt-8 rounded-2xl border bg-card p-5 text-sm">
+              <p className="font-medium text-foreground">Полезные разделы и руководства</p>
+              <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-muted-foreground">
+                {s.slug === "event-wifi" ? (
+                  <>
+                    <li><Link href="/blog/event-wifi-planning-guide/" className="text-brand hover:underline">Расчёт Wi-Fi на конференцию и фестиваль →</Link></li>
+                    <li><Link href="/equipment/" className="hover:text-foreground hover:underline">Совместимое оборудование</Link></li>
+                    <li><Link href="/glossary/pp-2607/" className="hover:text-foreground hover:underline">Требования ПП РФ № 2607</Link></li>
+                    <li><Link href="/cities/" className="hover:text-foreground hover:underline">Города присутствия</Link></li>
+                  </>
+                ) : (
+                  <>
+                    <li><Link href="/blog/wifi-law-compliance-checklist/" className="text-brand hover:underline">Чек-лист по ПП РФ № 2607 →</Link></li>
+                    <li><Link href="/blog/why-guest-wifi-still-matters/" className="hover:text-foreground hover:underline">Зачем гостевой Wi-Fi в 2026 году</Link></li>
+                    <li><Link href="/equipment/" className="hover:text-foreground hover:underline">Оборудование (12 вендоров)</Link></li>
+                    <li><Link href="/cities/" className="hover:text-foreground hover:underline">Города присутствия</Link></li>
+                    <li><Link href="/glossary/" className="hover:text-foreground hover:underline">Глоссарий Wi-Fi</Link></li>
+                  </>
+                )}
+              </ul>
             </div>
           </Container>
         </Section>

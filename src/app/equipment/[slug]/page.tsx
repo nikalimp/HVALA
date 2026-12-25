@@ -5,7 +5,24 @@ import { equipmentBySlug, equipmentVendors } from "@/content/equipment";
 import { glossaryBySlug } from "@/content/glossary";
 import { serviceBySlug } from "@/content/services";
 import { site } from "@/content/site";
+import { getPost } from "@/lib/posts";
 import { Container, Section } from "@/components/container";
+
+// Тематическая перелинковка вендоров со статьями блога по настройке Hotspot
+const vendorBlogSlugs: Record<string, string[]> = {
+  mikrotik: ["hotspot-mikrotik-setup-guide", "capsman-ros7-ax-wifi-guide", "walled-garden-ip-list-setup", "hotspot-timeouts-mac-cookies", "nat-firewall-filter-mangle-wifi", "vlan-tagged-untagged-trunk-bridge"],
+  cisco: ["hotspot-cisco-setup-guide", "hotspot-setup-manual-to-api"],
+  ubiquiti: ["hotspot-ubiquiti-unifi-guide", "captive-portal-android-ios-guide"],
+  "tp-link": ["hotspot-tp-link-omada-guide", "captive-portal-android-ios-guide"],
+  ruckus: ["hotspot-ruckus-grandstream-keenetic", "event-wifi-planning-guide"],
+  grandstream: ["hotspot-ruckus-grandstream-keenetic", "guest-wifi-setup-mistakes"],
+  keenetic: ["hotspot-ruckus-grandstream-keenetic", "wifi-law-compliance-checklist"],
+  "d-link": ["hotspot-ruckus-grandstream-keenetic", "wifi-session-and-traffic-limits"],
+  aruba: ["hotspot-setup-manual-to-api", "wifi-session-and-traffic-limits"],
+  huawei: ["hotspot-setup-manual-to-api", "captive-portal-android-ios-guide"],
+  eltex: ["hotspot-setup-manual-to-api", "wifi-law-compliance-checklist"],
+  zyxel: ["hotspot-setup-manual-to-api", "guest-wifi-setup-mistakes"],
+};
 import { Crumbs } from "@/components/crumbs";
 import { Cta } from "@/components/cta";
 import { JsonLd } from "@/components/json-ld";
@@ -40,6 +57,7 @@ export default async function EquipmentVendorPage({ params }: { params: Promise<
   const service = serviceBySlug("guest-wifi");
   const relatedVendors = v.relatedVendors.map(equipmentBySlug).filter((x): x is NonNullable<typeof x> => Boolean(x));
   const relatedTerms = v.relatedGlossary.map(glossaryBySlug).filter((x): x is NonNullable<typeof x> => Boolean(x));
+  const relatedPosts = (vendorBlogSlugs[v.slug] ?? []).map(getPost).filter((x): x is NonNullable<typeof x> => Boolean(x));
 
   return (
     <>
@@ -126,6 +144,25 @@ export default async function EquipmentVendorPage({ params }: { params: Promise<
               >
                 Подробнее об услуге →
               </Link>
+            </div>
+          )}
+
+          {relatedPosts.length > 0 && (
+            <div className="mt-10">
+              <h2 className="text-xl font-semibold">Инструкции по настройке {v.shortName} в блоге</h2>
+              <ul className="mt-4 grid gap-3 sm:grid-cols-2">
+                {relatedPosts.map((rp) => (
+                  <li key={rp.slug}>
+                    <Link
+                      href={`/blog/${rp.slug}/`}
+                      className="block h-full rounded-xl border bg-background p-4 transition-colors hover:border-brand"
+                    >
+                      <p className="font-medium leading-snug">{rp.title}</p>
+                      <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{rp.description}</p>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           )}
 
