@@ -12,7 +12,7 @@ const HEIGHT = 480;
 const LAT_MIN = 41.5;
 const LAT_MAX = 62.5;
 const LON_MIN = 27.0;
-const LON_MAX = 66.0;
+const LON_MAX = 71.0;
 const COS = Math.cos((((LAT_MIN + LAT_MAX) / 2) * Math.PI) / 180);
 
 function project(lat: number, lon: number) {
@@ -51,12 +51,12 @@ export function CitiesMap({ activeSlug, compact = false }: { activeSlug?: string
       <figure className="overflow-hidden rounded-2xl border bg-card p-4 sm:p-5">
         <figcaption className="mb-3 flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
           <span className="font-medium uppercase tracking-wider">География присутствия HVALA</span>
-          <span>25+ городов РФ · 5 ключевых направлений</span>
+          <span>25+ городов РФ · {cities.length} ключевых направлений</span>
         </figcaption>
         <svg
           viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
           role="img"
-          aria-label="Карта городов присутствия HVALA: Екатеринбург, Москва, Санкт-Петербург, Челябинск, Сочи"
+          aria-label={`Карта городов присутствия HVALA: ${cities.map((c) => c.name).join(", ")}`}
           className="h-auto w-full rounded-xl bg-muted/35"
           onMouseLeave={() => setHovered(null)}
         >
@@ -99,9 +99,21 @@ export function CitiesMap({ activeSlug, compact = false }: { activeSlug?: string
           {points.map((p) => {
             const isHighlighted = focusSlug === p.slug;
             const isDimmed = focusSlug !== null && focusSlug !== p.slug;
-            const labelX = p.slug === "chelyabinsk" ? p.x - 14 : p.x + 14;
-            const labelAnchor = p.slug === "chelyabinsk" ? "end" : "start";
-            const labelY = p.slug === "chelyabinsk" ? p.y + 18 : p.y + 5;
+            const offsets: Record<string, { dx: number; dy: number; anchor: "start" | "middle" | "end" }> = {
+              moscow: { dx: -12, dy: 5, anchor: "end" },
+              "nizhny-novgorod": { dx: 0, dy: -14, anchor: "middle" },
+              kazan: { dx: 12, dy: 16, anchor: "start" },
+              ufa: { dx: -12, dy: 16, anchor: "end" },
+              ekaterinburg: { dx: 0, dy: -15, anchor: "middle" },
+              chelyabinsk: { dx: 12, dy: 18, anchor: "start" },
+              tyumen: { dx: 12, dy: 5, anchor: "start" },
+              krasnodar: { dx: 12, dy: -8, anchor: "start" },
+              sochi: { dx: 12, dy: 14, anchor: "start" },
+            };
+            const off = offsets[p.slug] ?? { dx: 14, dy: 5, anchor: "start" as const };
+            const labelX = p.x + off.dx;
+            const labelAnchor = off.anchor;
+            const labelY = p.y + off.dy;
             return (
               <Link
                 key={p.slug}

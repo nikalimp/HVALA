@@ -7,9 +7,17 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
-# 301 переноса — сюда, по одному правилу на старый адрес (карта из specs/02-spec.md):
-# RewriteRule ^old-page/?$ /new-page/ [R=301,L]
+# Склейка www → основной домен (без %{HTTPS}/%{SERVER_PORT}, чтобы не было цикла за nginx REG.RU)
+RewriteCond %{HTTP_HOST} ^www\.hvalacloud\.com$ [NC]
+RewriteRule ^(.*)$ https://hvalacloud.com/$1 [R=301,L]
+
+# 301 переноса и закрытых разделов — по одному правилу на старый адрес:
 RewriteRule ^blog/wifi-ad-formats/?$ /blog/ [R=301,L]
+RewriteRule ^glossary/pp-758-801/?$ /glossary/pp-2607/ [R=301,L]
+RewriteRule ^glossary/radius-server/?$ /glossary/ [R=301,L]
+RewriteRule ^event/?$ /services/event-wifi/ [R=301,L]
+RewriteRule ^franchise/?$ /services/guest-wifi/ [R=301,L]
+RewriteRule ^trap/?$ /services/guest-wifi/ [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
