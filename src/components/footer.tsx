@@ -28,6 +28,7 @@ export function Footer() {
             ))}
             <li><Link href="/glossary/" className="hover:text-foreground">Глоссарий</Link></li>
             <li><Link href="/equipment/" className="hover:text-foreground">Оборудование</Link></li>
+            <li><Link href="/cities/" className="hover:text-foreground">Города</Link></li>
             {site.socials.map((s) => (
               <li key={s.href}><a href={s.href} target="_blank" rel="noopener me" className="hover:text-foreground">{s.label}</a></li>
             ))}

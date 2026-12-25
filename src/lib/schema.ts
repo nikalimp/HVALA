@@ -3,6 +3,7 @@ import { site } from "@/content/site";
 import type { Faq, Service } from "@/content/services";
 import type { GlossaryTerm } from "@/content/glossary";
 import type { EquipmentVendor } from "@/content/equipment";
+import type { CityPage } from "@/content/cities";
 
 export const orgId = `${site.url}/#org`;
 export const websiteId = `${site.url}/#website`;
@@ -146,6 +147,61 @@ export function equipmentSchema(v: EquipmentVendor) {
     author: { "@id": orgId },
     publisher: { "@id": orgId },
     mainEntityOfPage: `${site.url}/equipment/${v.slug}/`,
+  };
+}
+
+export function citiesListSchema(list: CityPage[]) {
+  return {
+    "@type": "ItemList",
+    "@id": `${site.url}/cities/#list`,
+    name: `Гостевой Wi-Fi в городах России — ${site.name}`,
+    url: `${site.url}/cities/`,
+    itemListElement: list.map((c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.h1,
+      url: `${site.url}/cities/${c.slug}/`,
+    })),
+  };
+}
+
+export function cityServiceSchema(c: CityPage) {
+  return {
+    "@type": "Service",
+    name: c.h1,
+    serviceType: "Подключение гостевого Wi-Fi с авторизацией",
+    description: c.answer,
+    url: `${site.url}/cities/${c.slug}/`,
+    provider: { "@id": orgId },
+    areaServed: {
+      "@type": "City",
+      name: c.name,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: c.name,
+        addressRegion: c.region,
+        addressCountry: "RU",
+      },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: c.geo.lat,
+        longitude: c.geo.lon,
+      },
+    },
+    offers: [
+      {
+        "@type": "Offer",
+        name: "Разовый платёж без абонентской платы",
+        price: "29900",
+        priceCurrency: "RUB",
+      },
+      {
+        "@type": "Offer",
+        name: "Годовая подписка без сторонней рекламы",
+        price: "29900",
+        priceCurrency: "RUB",
+      },
+    ],
   };
 }
 

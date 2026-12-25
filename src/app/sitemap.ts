@@ -3,6 +3,7 @@ import { site } from "@/content/site";
 import { services } from "@/content/services";
 import { glossaryTerms } from "@/content/glossary";
 import { equipmentVendors } from "@/content/equipment";
+import { cities } from "@/content/cities";
 import { getPosts } from "@/lib/posts";
 
 export const dynamic = "force-static";
@@ -26,5 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...glossaryTerms.map((t) => ({ url: `${site.url}/glossary/${t.slug}/`, lastModified: t.updated, priority: 0.6 })),
     { url: `${site.url}/equipment/`, lastModified: equipmentVendors.map((v) => v.updated).sort().at(-1), priority: 0.7 },
     ...equipmentVendors.map((v) => ({ url: `${site.url}/equipment/${v.slug}/`, lastModified: v.updated, priority: 0.6 })),
+    { url: `${site.url}/cities/`, lastModified: cities.map((c) => c.updated).sort().at(-1), priority: 0.7 },
+    ...cities.map((c) => ({ url: `${site.url}/cities/${c.slug}/`, lastModified: c.updated, priority: 0.6 })),
   ];
 }
