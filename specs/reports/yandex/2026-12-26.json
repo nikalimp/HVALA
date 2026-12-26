@@ -1,0 +1,1668 @@
+{
+ "host": "hvalacloud.com",
+ "generated": "2026-12-26T10:59:55.824Z",
+ "period": [
+  "2026-11-28",
+  "2026-12-25"
+ ],
+ "webmaster": {
+  "host": "https://hvalacloud.com/",
+  "sitemapAdded": {
+   "url": "https://hvalacloud.com/sitemap.xml",
+   "status": 504,
+   "body": ""
+  },
+  "verified": true,
+  "candidates": [
+   "https://hvalacloud.com/ verified=true"
+  ],
+  "summary": {
+   "sqi": 10,
+   "excluded_pages_count": 1,
+   "searchable_pages_count": 75,
+   "site_problems": {
+    "POSSIBLE_PROBLEM": 1
+   }
+  },
+  "queries": {
+   "count": 0,
+   "queries": [],
+   "date_from": "2026-11-28",
+   "date_to": "2026-12-22"
+  },
+  "history": {
+   "indicators": {
+    "TOTAL_SHOWS": [
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 11
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 29
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 50
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 12
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 13
+     },
+     {
+      "date": "2026-12-19T00:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-20T00:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-21T00:00:00.000+03:00",
+      "value": 19
+     },
+     {
+      "date": "2026-12-22T00:00:00.000+03:00",
+      "value": 21
+     },
+     {
+      "date": "2026-12-23T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-24T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-25T00:00:00.000+03:00",
+      "value": 0
+     }
+    ],
+    "TOTAL_CLICKS": [
+     {
+      "date": "2026-11-28T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-11-29T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-11-30T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-01T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-02T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-03T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-04T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-05T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-06T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-07T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-08T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-09T00:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-10T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-11T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-12T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-13T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-14T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-15T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-16T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-17T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-18T00:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-19T00:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-20T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-21T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-22T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-23T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-24T00:00:00.000+03:00",
+      "value": 0
+     },
+     {
+      "date": "2026-12-25T00:00:00.000+03:00",
+      "value": 0
+     }
+    ]
+   }
+  },
+  "indexing": {
+   "indicators": {
+    "HTTP_2XX": [
+     {
+      "date": "2026-11-30T18:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-01T15:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-02T16:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-03T09:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-04T08:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-05T19:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-06T17:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-07T18:00:00.000+03:00",
+      "value": 32
+     },
+     {
+      "date": "2026-12-08T06:00:00.000+03:00",
+      "value": 1
+     },
+     {
+      "date": "2026-12-09T21:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-10T19:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-11T21:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-12T18:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-13T19:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-14T21:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-15T14:00:00.000+03:00",
+      "value": 4
+     },
+     {
+      "date": "2026-12-16T13:00:00.000+03:00",
+      "value": 7
+     },
+     {
+      "date": "2026-12-17T14:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-18T21:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-19T22:00:00.000+03:00",
+      "value": 5
+     },
+     {
+      "date": "2026-12-20T22:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-21T12:00:00.000+03:00",
+      "value": 3
+     },
+     {
+      "date": "2026-12-22T20:00:00.000+03:00",
+      "value": 6
+     },
+     {
+      "date": "2026-12-23T14:00:00.000+03:00",
+      "value": 71
+     },
+     {
+      "date": "2026-12-24T18:00:00.000+03:00",
+      "value": 5
+     }
+    ],
+    "HTTP_4XX": [
+     {
+      "date": "2026-12-16T18:00:00.000+03:00",
+      "value": 2
+     },
+     {
+      "date": "2026-12-22T16:00:00.000+03:00",
+      "value": 1
+     }
+    ]
+   }
+  },
+  "inSearch": {
+   "history": [
+    {
+     "date": "2026-12-14T17:30:01.923+03:00",
+     "value": 13
+    },
+    {
+     "date": "2026-12-21T10:00:02.565+03:00",
+     "value": 71
+    }
+   ]
+  },
+  "sitemaps": {
+   "sitemaps": []
+  },
+  "diagnostics": {
+   "problems": {
+    "NO_SITEMAP_MODIFICATIONS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DNS_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "INSIGNIFICANT_CGI_PARAMETER": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "ERROR_IN_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_ERROR": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DUPLICATE_CONTENT_ATTRS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_REGIONS": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_ROBOTS_TXT": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "THREATS": {
+     "severity": "FATAL",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_NEED_PAPER": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NOT_IN_SPRAV": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "MAIN_MIRROR_IS_NOT_HTTPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "PRESENT",
+     "last_state_update": "2026-12-26T13:05:36.779+03:00"
+    },
+    "NO_METRIKA_COUNTER_BINDING": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": "2026-12-08T10:13:58.295+03:00"
+    },
+    "SLOW_AVG_RESPONSE_TIME": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "FAVICON_ERROR": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_TITLE": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_4XX": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DISALLOWED_IN_ROBOTS": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "DUPLICATE_PAGES": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "FAVICON_PROBLEM": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "BIG_FAVICON_ABSENT": {
+     "severity": "RECOMMENDATION",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "VIDEOHOST_OFFER_FAILED": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "SOFT_404": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "DOCUMENTS_MISSING_DESCRIPTION": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "CONNECT_FAILED": {
+     "severity": "FATAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "NOT_MOBILE_FRIENDLY": {
+     "severity": "RECOMMENDATION",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "ERRORS_IN_SITEMAPS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "TOO_MANY_DOMAINS_ON_SEARCH": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "ABSENT",
+     "last_state_update": null
+    },
+    "URL_ALERT_5XX": {
+     "severity": "CRITICAL",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    },
+    "MAIN_PAGE_REDIRECTS": {
+     "severity": "POSSIBLE_PROBLEM",
+     "state": "NOT_APPLICABLE",
+     "last_state_update": null
+    }
+   }
+  }
+ },
+ "metrika": {
+  "counter": {
+   "id": 114491110,
+   "site": "hvalacloud.com",
+   "status": "Active"
+  },
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:users",
+   "ym:s:bounceRate",
+   "ym:s:avgVisitDurationSeconds"
+  ],
+  "sources": {
+   "totals": [
+    183,
+    151,
+    40.43715847,
+    44.90710383
+   ],
+   "rows": [
+    {
+     "key": "Direct traffic",
+     "values": [
+      95,
+      93,
+      63.15789474,
+      11.10526316
+     ]
+    },
+    {
+     "key": "Search engine traffic",
+     "values": [
+      60,
+      56,
+      21.66666667,
+      103.53333333
+     ]
+    },
+    {
+     "key": "Internal traffic",
+     "values": [
+      27,
+      3,
+      3.7037037,
+      34.33333333
+     ]
+    },
+    {
+     "key": "Link traffic",
+     "values": [
+      1,
+      1,
+      0,
+      24
+     ]
+    }
+   ]
+  },
+  "referers": {
+   "totals": [
+    88,
+    59,
+    15.90909091,
+    81.39772727
+   ],
+   "rows": [
+    {
+     "key": "google.com",
+     "values": [
+      51,
+      48,
+      25.49019608,
+      88.76470588
+     ]
+    },
+    {
+     "key": "hvalacloud.com",
+     "values": [
+      27,
+      3,
+      3.7037037,
+      34.33333333
+     ]
+    },
+    {
+     "key": "yandex.ru",
+     "values": [
+      8,
+      7,
+      0,
+      179.875
+     ]
+    },
+    {
+     "key": "alice.yandex.ru",
+     "values": [
+      1,
+      1,
+      0,
+      24
+     ]
+    },
+    {
+     "key": "bing.com",
+     "values": [
+      1,
+      1,
+      0,
+      246
+     ]
+    }
+   ]
+  },
+  "ai": [
+   {
+    "key": "alice.yandex.ru",
+    "values": [
+     1,
+     1,
+     0,
+     24
+    ]
+   }
+  ],
+  "landing": {
+   "totals": [
+    183,
+    151,
+    40.43715847,
+    44.90710383
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      76,
+      73,
+      36.84210526,
+      41.22368421
+     ]
+    },
+    {
+     "key": "/contacts/",
+     "values": [
+      19,
+      4,
+      15.78947368,
+      40.73684211
+     ]
+    },
+    {
+     "key": "/services/guest-wifi/",
+     "values": [
+      12,
+      3,
+      16.66666667,
+      12.75
+     ]
+    },
+    {
+     "key": "/blog/open-wifi-fines-russia/",
+     "values": [
+      8,
+      7,
+      25,
+      11.375
+     ]
+    },
+    {
+     "key": "/glossary/wifi-authorization/",
+     "values": [
+      8,
+      8,
+      37.5,
+      10.375
+     ]
+    },
+    {
+     "key": "/glossary/pp-758-801/",
+     "values": [
+      6,
+      6,
+      83.33333333,
+      0.5
+     ]
+    },
+    {
+     "key": "/glossary/mac-address/",
+     "values": [
+      4,
+      4,
+      25,
+      11.25
+     ]
+    },
+    {
+     "key": "/glossary/vlan-trunk-bridge/",
+     "values": [
+      4,
+      2,
+      0,
+      15.5
+     ]
+    },
+    {
+     "key": "/glossary/hotspot/",
+     "values": [
+      3,
+      3,
+      66.66666667,
+      169
+     ]
+    },
+    {
+     "key": "/privacy-policy/",
+     "values": [
+      3,
+      3,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/capsman-ros7-ax-wifi-guide/",
+     "values": [
+      2,
+      2,
+      0,
+      664.5
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-setup-mistakes/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/one-time-payment-vs-subscription/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/wifi-auth-methods-comparison/",
+     "values": [
+      2,
+      2,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/blog/wifi-law-compliance-checklist/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/event",
+     "values": [
+      2,
+      2,
+      50,
+      8
+     ]
+    },
+    {
+     "key": "/glossary/capsman/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/glossary/captive-portal/",
+     "values": [
+      2,
+      2,
+      50,
+      31
+     ]
+    },
+    {
+     "key": "/glossary/walled-garden/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/wifi-session-limits/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/about/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-guest-database/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/hotspot-ubiquiti-unifi-guide/",
+     "values": [
+      1,
+      1,
+      0,
+      19
+     ]
+    },
+    {
+     "key": "/blog/o2o-conversions-guest-wifi/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/equipment/",
+     "values": [
+      1,
+      1,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/equipment/huawei/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/equipment/keenetic/",
+     "values": [
+      1,
+      1,
+      0,
+      1565
+     ]
+    },
+    {
+     "key": "/equipment/zyxel/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/franchise",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/franchise/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/call-authorization/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/cpm/",
+     "values": [
+      1,
+      1,
+      0,
+      246
+     ]
+    },
+    {
+     "key": "/glossary/guest-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/lost-guests/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mesh-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/nat-firewall-mangle/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/glossary/nps/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/o2o-marketing/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/ssid/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/services/event-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "landing90": {
+   "totals": [
+    183,
+    151,
+    40.43715847,
+    44.90710383
+   ],
+   "rows": [
+    {
+     "key": "/",
+     "values": [
+      76,
+      73,
+      36.84210526,
+      41.22368421
+     ]
+    },
+    {
+     "key": "/contacts/",
+     "values": [
+      19,
+      4,
+      15.78947368,
+      40.73684211
+     ]
+    },
+    {
+     "key": "/services/guest-wifi/",
+     "values": [
+      12,
+      3,
+      16.66666667,
+      12.75
+     ]
+    },
+    {
+     "key": "/blog/open-wifi-fines-russia/",
+     "values": [
+      8,
+      7,
+      25,
+      11.375
+     ]
+    },
+    {
+     "key": "/glossary/wifi-authorization/",
+     "values": [
+      8,
+      8,
+      37.5,
+      10.375
+     ]
+    },
+    {
+     "key": "/glossary/pp-758-801/",
+     "values": [
+      6,
+      6,
+      83.33333333,
+      0.5
+     ]
+    },
+    {
+     "key": "/glossary/mac-address/",
+     "values": [
+      4,
+      4,
+      25,
+      11.25
+     ]
+    },
+    {
+     "key": "/glossary/vlan-trunk-bridge/",
+     "values": [
+      4,
+      2,
+      0,
+      15.5
+     ]
+    },
+    {
+     "key": "/glossary/hotspot/",
+     "values": [
+      3,
+      3,
+      66.66666667,
+      169
+     ]
+    },
+    {
+     "key": "/privacy-policy/",
+     "values": [
+      3,
+      3,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/capsman-ros7-ax-wifi-guide/",
+     "values": [
+      2,
+      2,
+      0,
+      664.5
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-setup-mistakes/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/one-time-payment-vs-subscription/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/wifi-auth-methods-comparison/",
+     "values": [
+      2,
+      2,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/blog/wifi-law-compliance-checklist/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/event",
+     "values": [
+      2,
+      2,
+      50,
+      8
+     ]
+    },
+    {
+     "key": "/glossary/capsman/",
+     "values": [
+      2,
+      2,
+      50,
+      7.5
+     ]
+    },
+    {
+     "key": "/glossary/captive-portal/",
+     "values": [
+      2,
+      2,
+      50,
+      31
+     ]
+    },
+    {
+     "key": "/glossary/walled-garden/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/wifi-session-limits/",
+     "values": [
+      2,
+      2,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/about/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/guest-wifi-guest-database/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/blog/hotspot-ubiquiti-unifi-guide/",
+     "values": [
+      1,
+      1,
+      0,
+      19
+     ]
+    },
+    {
+     "key": "/blog/o2o-conversions-guest-wifi/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/equipment/",
+     "values": [
+      1,
+      1,
+      0,
+      22
+     ]
+    },
+    {
+     "key": "/equipment/huawei/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/equipment/keenetic/",
+     "values": [
+      1,
+      1,
+      0,
+      1565
+     ]
+    },
+    {
+     "key": "/equipment/zyxel/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/franchise",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/franchise/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/call-authorization/",
+     "values": [
+      1,
+      1,
+      0,
+      15
+     ]
+    },
+    {
+     "key": "/glossary/cpm/",
+     "values": [
+      1,
+      1,
+      0,
+      246
+     ]
+    },
+    {
+     "key": "/glossary/guest-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/lost-guests/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/mesh-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/nat-firewall-mangle/",
+     "values": [
+      1,
+      1,
+      0,
+      16
+     ]
+    },
+    {
+     "key": "/glossary/nps/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/o2o-marketing/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/glossary/ssid/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    },
+    {
+     "key": "/services/event-wifi/",
+     "values": [
+      1,
+      1,
+      100,
+      0
+     ]
+    }
+   ]
+  },
+  "daily": {
+   "totals": [
+    183,
+    151
+   ],
+   "rows": [
+    {
+     "key": "2026-11-29",
+     "values": [
+      1,
+      1
+     ]
+    },
+    {
+     "key": "2026-11-30",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-01",
+     "values": [
+      8,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-02",
+     "values": [
+      8,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-03",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-04",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-05",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-06",
+     "values": [
+      7,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-07",
+     "values": [
+      6,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-08",
+     "values": [
+      10,
+      10
+     ]
+    },
+    {
+     "key": "2026-12-09",
+     "values": [
+      14,
+      13
+     ]
+    },
+    {
+     "key": "2026-12-10",
+     "values": [
+      8,
+      8
+     ]
+    },
+    {
+     "key": "2026-12-11",
+     "values": [
+      8,
+      8
+     ]
+    },
+    {
+     "key": "2026-12-12",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-13",
+     "values": [
+      7,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-14",
+     "values": [
+      7,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-15",
+     "values": [
+      5,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-16",
+     "values": [
+      3,
+      3
+     ]
+    },
+    {
+     "key": "2026-12-17",
+     "values": [
+      6,
+      6
+     ]
+    },
+    {
+     "key": "2026-12-18",
+     "values": [
+      8,
+      8
+     ]
+    },
+    {
+     "key": "2026-12-19",
+     "values": [
+      5,
+      5
+     ]
+    },
+    {
+     "key": "2026-12-20",
+     "values": [
+      4,
+      4
+     ]
+    },
+    {
+     "key": "2026-12-21",
+     "values": [
+      11,
+      10
+     ]
+    },
+    {
+     "key": "2026-12-22",
+     "values": [
+      10,
+      10
+     ]
+    },
+    {
+     "key": "2026-12-23",
+     "values": [
+      9,
+      9
+     ]
+    },
+    {
+     "key": "2026-12-24",
+     "values": [
+      9,
+      7
+     ]
+    },
+    {
+     "key": "2026-12-25",
+     "values": [
+      6,
+      6
+     ]
+    }
+   ]
+  },
+  "goalsAny": {
+   "totals": [
+    4
+   ],
+   "rows": [
+    {
+     "key": "Search engine traffic",
+     "values": [
+      4
+     ]
+    }
+   ]
+  },
+  "leads": {
+   "goals": [
+    {
+     "id": 749012756,
+     "name": "Заявка с сайта (lead)"
+    }
+   ],
+   "bySource": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "byLanding": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "daily": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   },
+   "byLanding90": {
+    "totals": [
+     0
+    ],
+    "rows": []
+   }
+  }
+ }
+}
