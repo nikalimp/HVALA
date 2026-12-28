@@ -1,7 +1,7 @@
 ---
 title: "Как проверить Captive Portal перед запуском гостевого Wi-Fi"
 description: "Проверьте Captive Portal на iPhone и Android до открытия зала. Пять этапов приёмки, журнал проверки и порядок действий при сбое входа."
-date: "2026-12-28"
+date: 2026-12-28
 cover: "/blog/captive-portal-acceptance/cover.jpg"
 coverAlt: "Приёмка Captive Portal"
 rubric: "Оборудование и настройка (для сисадминов)"
