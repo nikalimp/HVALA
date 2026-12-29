@@ -1,7 +1,7 @@
 ---
 title: "CAPsMAN MikroTik: как оценить переход на новый контроллер"
 description: "Как оценить переход на WiFi CAPsMAN MikroTik. Сверяем пакеты точек, проверяем гостевой VLAN на пилоте и закладываем время на откат."
-date: "2026-12-29"
+date: 2026-12-29
 cover: "/blog/capsman-migration-cost/cover.jpg"
 coverAlt: "Переход на WiFi CAPsMAN"
 rubric: "Оборудование и настройка (для сисадминов)"
