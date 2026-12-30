@@ -1,7 +1,7 @@
 ---
 title: "Частный MAC-адрес в Wi-Fi: iPhone, Android и повторный вход"
 description: "Чем частный MAC-адрес на iPhone и Android отличается от MAC-куки роутера. Сравниваем режимы, повторный вход и подсчёт устройств в гостевой сети."
-date: "2026-12-30"
+date: 2026-12-30
 cover: "/blog/private-mac-guest-wifi/cover.jpg"
 coverAlt: "Частный MAC и повторный вход"
 rubric: "Оборудование и настройка (для сисадминов)"
