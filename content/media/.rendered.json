@@ -26,5 +26,11 @@
  "wifi-auth-methods-comparison": "6e22998474ca",
  "wifi-law-compliance-checklist": "73e8ed6fd5a0",
  "wifi-session-and-traffic-limits": "aaa86ba5806d",
- "wifi-trigger-campaigns-templates": "155c3a8238fc"
+ "wifi-trigger-campaigns-templates": "155c3a8238fc",
+ "event-wifi-dismantling-checklist": "19a27e689e69",
+ "guest-wifi-after-router-replacement": "f3e7aace7e44",
+ "guest-wifi-change-window": "dc55cd5a2b0b",
+ "guest-wifi-guest-database": "9748e4963d9c",
+ "guest-wifi-network-handover": "aca7ce2ba7a5",
+ "guest-wifi-support-request": "4c9c52d62864"
 }
